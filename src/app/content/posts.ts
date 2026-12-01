@@ -1135,4 +1135,91 @@ Os planos publicados são mensal R$ 24,90, trimestral R$ 69,90, semestral R$ 130
 O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Diga o modelo do aparelho, qual dos três players está usando, o formato que recebeu e em que passo parou. Não envie a senha em grupo nem em print.
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-nao-abre",
+    path: "/blog/iptv-nao-abre",
+    title: "IPTV não abre: lista, login e tela preta | Coffee Play",
+    description:
+      "IPTV não abre? Veja o que conferir quando a lista não carrega, o login dá erro ou a tela fica preta, antes de chamar o suporte 24 horas no WhatsApp.",
+    h1: "IPTV não abre: lista, login e tela preta",
+    eyebrow: "Guia",
+    intro:
+      "Você abre o aplicativo para assistir e nada acontece: a lista não termina de carregar, o login é recusado ou o canal fica preto. Quase sempre dá para descobrir de que lado está a falha com alguns testes simples, feitos na ordem certa, sem apagar tudo logo de início.",
+    related: [relatedBase.m3u, relatedBase.travando, relatedBase.apps, relatedBase.faq],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Descubra em que passo parou
+
+“Não abre” descreve problemas bem diferentes. Antes de mexer em qualquer coisa, veja em que ponto a tela para. Se o aplicativo nem inicia, o assunto é o aplicativo ou o aparelho. Se ele inicia e recusa o acesso, o assunto são os dados digitados ou a conexão. Se a lista aparece e o canal fica preto, o acesso já entrou e a falha está depois dele.
+
+- O aplicativo fecha sozinho ou não passa da tela inicial.
+- Aparece erro de login, usuário inválido ou falha ao entrar.
+- A lista fica carregando e não termina, ou termina vazia.
+- Os canais aparecem, mas a imagem não começa.
+- Funcionava antes e deixou de abrir.
+
+Anote a frase exata que aparece na tela. Cada player escreve o erro de um jeito, e a mesma mensagem pode ter mais de uma causa. Por isso vale conferir os itens abaixo em ordem, mudando uma coisa de cada vez.
+
+## O aplicativo não abre
+
+Quando o problema é antes da lista, feche o aplicativo por completo e abra de novo. Se continuar, desligue o aparelho da tomada ou reinicie o celular, espere um pouco e ligue outra vez. Veja também se há espaço livre e se a loja do próprio aparelho oferece uma atualização do aplicativo ou do sistema.
+
+Se só um player falha, outro que esteja na loja do aparelho e aceite o mesmo formato serve de comparação. A página de [apps](/apps) mostra como alguns deles pedem o acesso, e o texto [Smarters, TiviMate ou XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv) ajuda a escolher. O Coffee Play não exige um aplicativo único. Antes de apagar e reinstalar, confirme que você ainda tem a mensagem com os dados, porque o player pode perder o que estava salvo.
+
+## A lista não carrega
+
+O acesso chega no WhatsApp ou no e-mail quando o teste é solicitado ou o pagamento é confirmado. Essa mensagem é a referência. Compare o que está no aplicativo com o que está nela, e não com a memória.
+
+Se você recebeu um link único, ele entra na opção de playlist, lista ou URL M3U. Esses endereços costumam ser longos. Um pedaço que ficou de fora na hora de copiar, ou um espaço colado no fim, já basta para a lista falhar. Copie direto da mensagem, de preferência colando no próprio aparelho. Digitando com o controle remoto, revise com calma antes de salvar.
+
+Se a lista começa a carregar e demora muito, espere terminar ao menos uma vez antes de cancelar. Fechar no meio e tentar de novo várias vezes não mostra onde está o problema. Se ela termina vazia, remova a entrada com erro e cadastre outra vez a partir da mensagem original.
+
+## Erro de login com usuário e senha
+
+Quando a mensagem traz servidor, usuário e senha, use a opção de login, Xtream Codes ou API. Os três campos são diferentes, e o nome da playlist é só um apelido para você. A explicação dos dois formatos está em [M3U ou Xtream Codes](/blog/m3u-ou-xtream-codes).
+
+- Confira maiúsculas e minúsculas, uma a uma.
+- Olhe letras e números parecidos, como a letra O e o número zero, ou a letra l e o número 1.
+- Apague espaços antes e depois de cada campo.
+- Veja se o teclado não colocou a primeira letra em maiúscula sozinho.
+- Copie o endereço do servidor inteiro, do jeito que veio.
+- Não cole um link M3U dentro do campo de senha.
+
+Não complete um endereço que a mensagem não trouxe e não use dados de tutorial de terceiros. Eles não abrem o Coffee Play. Se depois da revisão o erro continuar, peça ao suporte para conferir ou reenviar o acesso.
+
+## A lista abre, mas a tela fica preta
+
+Aqui o aplicativo já recebeu a lista. Teste mais de um canal e também um filme ou uma série on demand. Se um canal falha e os outros tocam, anote o nome dele e o horário. Se nada toca, siga para a conexão.
+
+O mínimo publicado pelo Coffee Play é uma internet de 10 Mega. Meça perto do aparelho em que você assiste, não ao lado do roteador. Reinicie o roteador uma vez e, se a TV tiver entrada de rede, experimente o cabo. Outra rede, como o roteador do celular, também serve de comparação por alguns minutos, lembrando que isso gasta os dados móveis. Veja em [qual internet preciso para IPTV 4K](/blog/internet-para-iptv-4k) por que um canal em 4K pede mais folga que um em HD.
+
+Quando a imagem começa e depois congela, o caso é outro, e o passo a passo está em [IPTV travando](/blog/iptv-travando). Quando só falta a grade de programação e os canais tocam, veja o guia de [EPG no IPTV](/blog/epg-guia-de-programacao-iptv).
+
+## Parou depois de funcionar
+
+Pense no que mudou: troca de aparelho, aplicativo reinstalado, roteador novo ou outra pessoa usando o acesso. Os planos padrão são para 1 tela. Se o mesmo login ficou aberto na TV e no celular, feche em um deles, espere um minuto e abra só no outro. Quem precisa de telas simultâneas deve consultar o preço de pontos adicionais, que não está publicado no site.
+
+Confira também o período contratado. A renovação do Coffee Play é manual, então vale olhar a data do último pagamento. Se estiver na dúvida, pergunte ao suporte antes de apagar a lista. Os períodos e valores estão em [planos](/planos), e o pagamento pode ser feito por PIX, cartão de crédito ou boleto.
+
+## Compare em outro aparelho
+
+Esse é o teste que mais separa as causas, desde que o primeiro aparelho fique fechado. Abra o mesmo acesso em um segundo aparelho compatível, na mesma rede.
+
+- Abriu no segundo: os dados funcionam, então revise o aplicativo e o sinal do primeiro.
+- Não abriu em nenhum: revise os campos, depois a internet, e chame o suporte.
+- Abriu em outra rede e não na sua: o caminho a investigar é o Wi-Fi, o roteador ou a operadora.
+
+Os aparelhos compatíveis e o caminho de cada um estão em [instalação por aparelho](/instalacao). Quem ainda vai assinar pode fazer essa conferência dentro do [teste grátis de 4 horas](/teste-gratis), no aparelho e no cômodo em que pretende assistir.
+
+## O que evitar
+
+Não instale arquivo solto ou APK de site desconhecido para tentar resolver. Não entregue seu usuário a quem promete consertar em grupo ou rede social. Não publique foto da tela em que a senha ou o link completo apareçam, porque quem copia esses dados passa a disputar a sua única tela. Há mais orientações em [cuidados ao assinar](/blog/iptv-e-seguro).
+
+## O que dizer ao suporte
+
+O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Uma mensagem completa encurta a conversa: modelo do aparelho, nome do aplicativo, formato recebido, frase do erro, se algum canal toca, se o acesso abre em outro aparelho e se funciona em outra rede. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
