@@ -1222,4 +1222,108 @@ Não instale arquivo solto ou APK de site desconhecido para tentar resolver. Nã
 O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Uma mensagem completa encurta a conversa: modelo do aparelho, nome do aplicativo, formato recebido, frase do erro, se algum canal toca, se o acesso abre em outro aparelho e se funciona em outra rede. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-em-duas-tvs",
+    path: "/blog/iptv-em-duas-tvs",
+    title: "IPTV em duas TVs: como funcionam as telas | Coffee Play",
+    description:
+      "IPTV em duas TVs ou mais? Veja o que o plano de 1 tela do Coffee Play cobre, como evitar quedas e como perguntar sobre pontos adicionais no WhatsApp.",
+    h1: "IPTV em duas TVs: como funcionam as telas",
+    eyebrow: "Guia",
+    intro:
+      "Muita casa tem uma TV na sala, outra no quarto e um celular sempre à mão. A dúvida é se o mesmo acesso serve para todos ao mesmo tempo. A resposta curta depende do plano, e entender o que conta como uma tela evita comprar aparelho à toa e perder o jogo por uma queda sem explicação.",
+    related: [relatedBase.faq, relatedBase.planos, relatedBase.aparelho, relatedBase.travando],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Resposta curta
+
+Os planos padrão do Coffee Play são para 1 tela. Na prática, isso quer dizer uma reprodução de cada vez por acesso. Se a sala e o quarto precisam assistir ao mesmo tempo, o plano padrão não foi descrito para isso, e a resposta do site é consultar os preços especiais de pontos adicionais. Esse valor não está publicado, então a pergunta certa vai para o WhatsApp, antes de comprar um segundo aparelho.
+
+Ter duas TVs na casa não é problema. O problema aparece quando as duas tocam juntas no mesmo acesso.
+
+## O que conta como uma tela
+
+Uma tela é qualquer aparelho reproduzindo imagem com o seu acesso naquele momento. Não importa se é uma Smart TV, um Fire Stick, uma TV Box, um computador, o celular ou um Chromecast recebendo a transmissão. O que pesa é o número de reproduções simultâneas.
+
+Alguns exemplos do dia a dia:
+
+- TV da sala ligada e celular aberto no bolso com o aplicativo ainda rodando.
+- Filme na TV do quarto e jogo na sala, os dois no mesmo acesso.
+- Tablet esquecido com o aplicativo aberto enquanto a família assiste na TV.
+- Celular transmitindo para o Chromecast e a Smart TV aberta ao mesmo tempo.
+
+Nos quatro casos há duas reproduções. Quando uma delas aparece como falha do canal, a causa muitas vezes é essa, e não o sinal.
+
+## Sintomas de duas telas no mesmo acesso
+
+O site descreve o efeito assim: quando duas pessoas abrem o mesmo login ao mesmo tempo, uma das duas tende a cair, voltar ou ficar em buffer. Dá para reconhecer o padrão:
+
+- A imagem funcionava e parou assim que alguém abriu outro aparelho.
+- O canal fecha e abre sozinho, sem que a internet tenha caído.
+- A lista parece inválida de repente, num acesso que abria normalmente.
+- O problema some quando só uma TV fica ligada.
+
+Antes de trocar de aplicativo ou reiniciar o roteador, faça o teste simples: feche o aplicativo em todos os outros aparelhos, inclusive no celular, espere um minuto e abra só no que você quer usar. Se a imagem firmar, você achou a causa. Se continuar travando com uma tela só, o caminho é outro, e está em [IPTV travando](/blog/iptv-travando).
+
+## Se a casa tem mais de uma TV, mas ninguém assiste junto
+
+Muita casa tem duas ou três TVs e usa uma por vez: a família na sala à noite e uma pessoa no quarto de manhã, por exemplo. Nesse caso, o plano de 1 tela pode ser suficiente, desde que o outro aparelho esteja realmente fechado.
+
+O cuidado é de rotina:
+
+- Feche o aplicativo ao sair de um cômodo, em vez de só desligar a TV com o controle. Em alguns aparelhos, desligar não encerra o aplicativo.
+- Combine com quem mora com você quem está usando o acesso no momento.
+- Lembre do celular e do tablet, que costumam ser os que ficam abertos sem ninguém perceber.
+
+Esse arranjo funciona melhor quando as duas TVs têm o mesmo aplicativo configurado, porque você só precisa seguir a mensagem com os dados para cadastrar o acesso nos dois. A diferença entre os formatos está em [M3U ou Xtream Codes](/blog/m3u-ou-xtream-codes).
+
+## Se duas pessoas precisam assistir ao mesmo tempo
+
+É o caso de sala e quarto juntos, de um jogo para a família e um filme para a criança, ou de um casal com horários diferentes. Aqui o plano de 1 tela não cobre a necessidade, e há um caminho publicado: o Coffee Play informa que existem preços especiais para pontos adicionais, e que quem precisa de telas simultâneas deve consultar.
+
+O valor não aparece no site e este guia não vai chutar um número. O que dá para fazer é chegar ao WhatsApp com a pergunta pronta. No WhatsApp do suporte, (21) 98799-8271, que atende 24 horas, informe:
+
+- quantas TVs ou aparelhos precisam tocar ao mesmo tempo;
+- o modelo de cada um e se estão na mesma casa;
+- qual período você pensa em contratar;
+- se já fez o teste grátis e em qual aparelho.
+
+Perguntar custa menos do que comprar duas caixas e deixá-las ligadas num acesso só, as duas caindo no meio do programa. O guia de [melhor aparelho para IPTV](/blog/melhor-aparelho-para-iptv) faz o mesmo alerta antes da compra.
+
+## Compartilhar com outra casa não é o caso
+
+Há uma diferença entre usar o acesso em duas TVs da sua casa, uma de cada vez, e repassar o login para outra residência. Usuário, senha ou link de lista são como a chave de casa. Repassar espalha a credencial, e as duas casas podem acabar disputando a mesma tela única. Os [cuidados ao assinar](/blog/iptv-e-seguro) explicam por que guardar esses dados só com quem mora com você.
+
+Pela mesma razão, não publique foto da tela com a senha ou o link completo em grupo da família ou rede social.
+
+## A internet também divide
+
+Duas telas ligadas não disputam só o acesso. Elas também dividem a internet da casa. O mínimo publicado pelo Coffee Play é de 10 Mega, medido perto do aparelho. Se alguém está em videochamada, baixando uma atualização de jogo ou com câmeras ligadas, a margem diminui, e a imagem pode picotar mesmo com uma tela só.
+
+Por isso, se você contratar pontos adicionais, vale olhar a rede antes. Um canal em 4K pede mais folga que um em HD, como explica [qual internet preciso para IPTV 4K](/blog/internet-para-iptv-4k). Não é obrigatório assistir tudo em 4K: baixar a qualidade em uma das TVs alivia a rede sem trocar nada no acesso.
+
+## Chromecast e o celular como controle
+
+O celular costuma ser o aparelho que atrapalha sem querer. Quando você transmite para o Chromecast, a reprodução é uma só: o celular leva a imagem e a TV só exibe. Mas se a Smart TV tiver o mesmo aplicativo aberto e logado, são duas. O passo a passo da transmissão está em [IPTV no Chromecast](/blog/iptv-no-chromecast).
+
+Use o celular só para escolher o canal, e confira se nenhum outro aparelho ficou com o aplicativo aberto em segundo plano.
+
+## Como conferir no teste grátis
+
+Quem ainda vai assinar pode usar o [teste grátis de 4 horas](/teste-gratis) para ver como a casa se comporta. Escolha o aparelho em que você mais assiste, abra um canal ao vivo por alguns minutos e depois anote o que acontece quando um segundo aparelho abre o mesmo acesso. Se o segundo derruba o primeiro, você já sabe que a sua rotina precisa de ponto adicional, e pode perguntar o valor antes de fechar um período.
+
+Os períodos e valores publicados estão em [planos](/planos): mensal R$ 24,90, trimestral R$ 69,90, semestral R$ 130,00 e anual R$ 250,00, sem multa, sem fidelidade e com renovação manual. O pagamento pode ser feito por PIX, cartão de crédito ou boleto. Os aparelhos compatíveis e o caminho de cada um estão em [instalação por aparelho](/instalacao).
+
+## Resumo para decidir
+
+- Uma TV por vez, com os outros aparelhos fechados: o plano de 1 tela costuma bastar.
+- Duas ou mais ao mesmo tempo: pergunte no WhatsApp sobre pontos adicionais, que têm preço especial não publicado.
+- Imagem caindo quando outro aparelho abre: feche os demais e espere um minuto antes de culpar o aplicativo.
+- Outra residência: não repasse o login.
+
+Mais respostas curtas, inclusive a pergunta sobre mais de uma tela, estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
