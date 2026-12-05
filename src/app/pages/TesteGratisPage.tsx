@@ -40,7 +40,7 @@ export const TesteGratisPage = () => {
             <li>Chame no WhatsApp pelo botão de teste, no aparelho em que você vai assistir.</li>
             <li>Espere os dados no WhatsApp ou no e-mail. O envio é imediato e automático.</li>
             <li>Abra na Smart TV, no TV Box, no celular ou no computador, com internet de no mínimo 10 Mega.</li>
-            <li>Se a imagem servir, os períodos publicados estão na página de planos, sem multa e sem fidelidade.</li>
+            <li>Se a imagem servir, veja como <Link to="/comprar-iptv" className="text-[#C67C2E] font-semibold hover:underline">comprar IPTV</Link> e os períodos publicados na página de <Link to="/planos" className="text-[#C67C2E] font-semibold hover:underline">planos</Link>, sem multa e sem fidelidade.</li>
           </ol>
           <p>
             Os aparelhos compatíveis estão em <Link to="/instalacao" className="text-[#C67C2E] font-semibold hover:underline">instalação</Link>.

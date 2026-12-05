@@ -179,10 +179,15 @@ export const devicePages: DevicePageContent[] = [
   },
 ];
 
-export const PLANOS_TITLE = "Planos e Preços de IPTV | Coffee Play";
+export const PLANOS_TITLE = "Assinar IPTV: Planos e Preços | Coffee Play";
 export const PLANOS_DESCRIPTION =
-  "Planos sem multas, sem fidelidade e com renovação manual: mensal R$ 24,90, trimestral R$ 69,90, semestral R$ 130,00 e anual R$ 250,00. PIX, cartão ou boleto.";
-export const PLANOS_H1 = "Planos e preços do Coffee Play";
+  "Quer assinar IPTV? Planos sem multas e sem fidelidade: mensal R$ 24,90, trimestral R$ 69,90, semestral R$ 130,00 e anual R$ 250,00. PIX, cartão ou boleto.";
+export const PLANOS_H1 = "Assinar IPTV: planos e preços do Coffee Play";
+
+export const COMPRAR_TITLE = "Comprar IPTV: Preços e Teste Grátis | Coffee Play";
+export const COMPRAR_DESCRIPTION =
+  "Quer comprar IPTV? Veja os planos do Coffee Play a partir de R$ 24,90, sem fidelidade, e peça o teste grátis de 4 horas no WhatsApp antes de pagar.";
+export const COMPRAR_H1 = "Comprar IPTV: como funciona e quanto custa";
 
 export const FAQ_TITLE = "Dúvidas Frequentes sobre IPTV | Coffee Play";
 export const FAQ_DESCRIPTION =
@@ -213,7 +218,7 @@ export const NOT_FOUND_TITLE = "Página não encontrada | Coffee Play";
 export const NOT_FOUND_DESCRIPTION =
   "Esse endereço não existe no Coffee Play. Volte ao início, veja os planos, a instalação por dispositivo ou as dúvidas frequentes.";
 
-export type SeoKind = "home" | "planos" | "faq" | "hub" | "device" | "notfound" | "blog" | "article" | "apps" | "app" | "teste";
+export type SeoKind = "home" | "planos" | "faq" | "hub" | "device" | "notfound" | "blog" | "article" | "apps" | "app" | "teste" | "comprar";
 
 export type SeoRoute = {
   path: string;
@@ -309,6 +314,18 @@ export const seoRoutes: SeoRoute[] = [
     h1Includes: [TESTE_H1],
     htmlIncludes: ["4 horas", "WhatsApp", "10 Mega"],
     kind: "teste",
+    changefreq: "weekly",
+    priority: "0.8",
+  },
+  {
+    path: "/comprar-iptv",
+    renderPath: "/comprar-iptv",
+    file: "comprar-iptv/index.html",
+    title: COMPRAR_TITLE,
+    description: COMPRAR_DESCRIPTION,
+    h1Includes: [COMPRAR_H1],
+    htmlIncludes: ["24,90", "69,90", "130,00", "250,00", "4 horas", "WhatsApp"],
+    kind: "comprar",
     changefreq: "weekly",
     priority: "0.8",
   },
