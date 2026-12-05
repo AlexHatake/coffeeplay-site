@@ -24,6 +24,7 @@ export const Footer = () => {
           <ul className="space-y-3 text-gray-400 text-sm">
             <li><Link to="/" className="hover:text-[#C67C2E] transition-colors">Início</Link></li>
             <li><Link to="/planos" className="hover:text-[#C67C2E] transition-colors">Planos</Link></li>
+            <li><Link to="/comprar-iptv" className="hover:text-[#C67C2E] transition-colors">Comprar IPTV</Link></li>
             <li><Link to="/instalacao" className="hover:text-[#C67C2E] transition-colors">Dispositivos</Link></li>
             <li><Link to="/instalacao/smart-tv" className="hover:text-[#C67C2E] transition-colors">Smart TV</Link></li>
             <li><Link to="/instalacao/android-tv-box" className="hover:text-[#C67C2E] transition-colors">Android e TV Box</Link></li>

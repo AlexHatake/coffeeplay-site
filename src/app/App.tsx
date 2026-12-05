@@ -11,6 +11,7 @@ import { BlogPage } from "./pages/BlogPage";
 import { ArticlePage } from "./pages/ArticlePage";
 import { AppsPage } from "./pages/AppsPage";
 import { AppGuidePage } from "./pages/AppGuidePage";
+import { ComprarIptvPage } from "./pages/ComprarIptvPage";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <Route element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="planos" element={<PlanosPage />} />
+        <Route path="comprar-iptv" element={<ComprarIptvPage />} />
         <Route path="faq" element={<FaqPage />} />
         <Route path="instalacao" element={<InstalacaoPage />} />
         <Route path="instalacao/:slug" element={<DevicePage />} />

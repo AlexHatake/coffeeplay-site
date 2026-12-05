@@ -315,7 +315,8 @@ async function check(urlPath, status, includes) {
 }
 
 await check("/", 200, "IPTV Premium com");
-await check("/planos", 200, "Planos e preços do Coffee Play");
+await check("/planos", 200, "planos e preços do Coffee Play");
+await check("/comprar-iptv", 200, "Comprar IPTV: como funciona e quanto custa");
 await check("/faq", 200, "Posso testar antes de pagar?");
 await check("/instalacao", 200, "Onde instalar o Coffee Play");
 await check("/instalacao/smart-tv", 200, "Coffee Play na Smart TV");
