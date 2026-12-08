@@ -1326,4 +1326,95 @@ Os períodos e valores publicados estão em [planos](/planos): mensal R$ 24,90, 
 Mais respostas curtas, inclusive a pergunta sobre mais de uma tela, estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-atraso-no-jogo-ao-vivo",
+    path: "/blog/iptv-atraso-no-jogo-ao-vivo",
+    title: "IPTV com atraso no jogo ao vivo: o que fazer | Coffee Play",
+    description:
+      "O gol chega depois do grito do vizinho? Entenda o atraso do jogo ao vivo no IPTV, o que dá para reduzir no aparelho e na rede e como testar em casa.",
+    h1: "Atraso no jogo ao vivo no IPTV: o que fazer",
+    eyebrow: "Guia",
+    intro:
+      "O vizinho grita gol e na sua tela a bola ainda está no meio do campo. A imagem não trava, não há erro, ela só chega depois. Esse atraso, também chamado de delay, tem uma parte que nasce no caminho da transmissão e outra que se acumula dentro da sua casa. Só a segunda está ao seu alcance.",
+    related: [
+      { href: "/blog/esporte-filmes-e-series", label: "Como achar esporte na lista" },
+      relatedBase.travando,
+      relatedBase.internet,
+      relatedBase.teste,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Atraso não é a mesma coisa que travamento
+
+Os dois estragam o jogo, mas pedem cuidados diferentes. No travamento, a imagem congela, o som corta ou o canal volta do começo. No atraso, tudo roda liso, só que alguns instantes depois do que está acontecendo no estádio. Você percebe quando compara com outra fonte: o rádio, o aviso de um aplicativo de placar, uma mensagem no grupo ou o barulho da rua.
+
+Se a sua imagem para e volta, comece pelo guia de [IPTV travando](/blog/iptv-travando). Se ela está estável e apenas chega tarde, siga por aqui. Misturar os dois leva a mudanças que resolvem um e pioram o outro.
+
+## De onde vem o atraso
+
+Nenhuma transmissão ao vivo é instantânea. Antes de aparecer na sua TV, a imagem é captada, preparada, enviada, distribuída e montada pelo aplicativo. Cada etapa guarda um pedaço do vídeo por um momento. Pela internet, o player ainda costuma juntar uma pequena reserva antes de exibir, para que uma oscilação da rede não vire tela parada. Essa reserva é o chamado buffer.
+
+Por isso é normal que fontes diferentes não batam. O rádio, a TV aberta, a TV por assinatura e o IPTV podem mostrar o mesmo lance em momentos diferentes. O Coffee Play não publica um tempo de atraso e este guia não vai inventar um número. Também não existe ajuste caseiro que faça uma transmissão pela internet virar tempo real.
+
+O que dá para fazer é evitar que a sua casa some atraso em cima do que já vem do caminho.
+
+## Volte para o ponto ao vivo
+
+Este é o teste mais simples e muitas vezes o mais esquecido. Se você pausou o jogo, se a TV ficou ligada por horas no mesmo canal ou se a imagem engasgou várias vezes, a reprodução pode ter ficado para trás. Em muitos players, o vídeo retoma de onde parou, e não do momento atual.
+
+Saia do canal e entre de novo. Se preferir, troque para outro e volte. Compare com a mesma fonte de antes. Quando a diferença diminui, o atraso era acumulado, e vale repetir esse passo poucos minutos antes de a partida começar e no intervalo.
+
+- Abra o canal perto da hora do jogo, em vez de deixá-lo ligado desde cedo.
+- Evite pausar o ao vivo se o placar em tempo próximo importa para você.
+- Depois de um engasgo longo, feche o canal e abra outra vez.
+
+## Compare canais e qualidades
+
+A mesma lista pode trazer mais de uma versão de um canal, como SD, HD, Full HD ou 4K, e o atraso nem sempre é igual entre elas. Abra uma, anote o relógio do placar, mude para a outra e compare. Não há regra que diga qual vem na frente. Só a medição na sua lista responde.
+
+Uma qualidade mais leve também exige menos da rede, o que reduz engasgos, e engasgo é uma das formas de o atraso crescer. O mínimo publicado pelo Coffee Play é de 10 Mega, e um canal em 4K pede mais folga, como explica [qual internet preciso para IPTV 4K](/blog/internet-para-iptv-4k). Se a lista da sua casa não traz versões diferentes, fique com a que abre estável. O caminho para encontrar o canal está em [como achar esporte, filmes e séries](/blog/esporte-filmes-e-series).
+
+## Buffer e formato no aplicativo
+
+Alguns players deixam escolher o tamanho do buffer. Um buffer maior guarda mais vídeo antes de exibir: ajuda contra travadas e tende a aumentar o atraso. Um buffer menor aproxima a imagem do ao vivo, mas deixa menos margem quando a rede oscila.
+
+Alguns também permitem escolher o formato da transmissão, geralmente com os nomes HLS e MPEG-TS. O HLS entrega o vídeo em pedaços e costuma ficar mais atrás. O MPEG-TS tende a ficar mais perto, mas o resultado depende do acesso, do aparelho e da rede.
+
+Nem todo aplicativo tem essas opções, e o nome e o lugar delas mudam de um para outro. Mexa em uma coisa de cada vez e anote como estava antes, para poder desfazer. Se o canal deixar de abrir ou começar a travar, volte ao ajuste original. O Coffee Play não exige um player único. Os exemplos estão em [apps](/apps) e na comparação entre [Smarters, TiviMate e XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv).
+
+## Rede e aparelho
+
+Atraso que aumenta ao longo da partida costuma apontar para a casa. Wi-Fi fraco faz o player parar para recarregar, e cada parada pode empurrar a imagem para trás. Aproxime o roteador, use cabo de rede se o aparelho tiver entrada e pause downloads e atualizações durante o jogo.
+
+No aparelho, feche os outros aplicativos e reinicie antes de uma partida importante se ele estiver lento. Quando você transmite do celular para a TV, há mais um passo no caminho. Vale comparar com um aplicativo instalado direto na TV, na TV Box ou no Fire Stick. O texto sobre [IPTV no Chromecast](/blog/iptv-no-chromecast) mostra como a transmissão funciona, e a página de [instalação](/instalacao) separa o caminho de cada aparelho.
+
+## Como não estragar o lance antes da hora
+
+Como parte do atraso não some, o jeito mais eficaz de proteger a surpresa é cuidar do que chega antes da imagem.
+
+- Silencie os avisos de aplicativos de placar durante a partida.
+- Silencie os grupos de conversa até o apito final.
+- Não deixe o rádio ligado em outro cômodo.
+- Em dia de clássico, feche a janela que dá para o bar da esquina.
+
+Em casa com duas TVs, lembre que os planos padrão do Coffee Play são para 1 tela. Abrir o mesmo login na sala e no quarto para comparar o atraso pode derrubar uma das duas. Feche uma antes de abrir a outra. A explicação está em [IPTV em duas TVs](/blog/iptv-em-duas-tvs).
+
+## Faça a medição no teste grátis
+
+Quem ainda não assinou pode usar o [teste grátis de 4 horas](/teste-gratis) para medir isso antes de pagar. Peça o teste num dia e horário em que haja partida ao vivo, e use o aparelho e o cômodo de sempre.
+
+- Escolha uma fonte de comparação e use a mesma do começo ao fim.
+- Anote a diferença logo depois de abrir o canal.
+- Confira de novo depois de meia hora, sem pausar.
+- Teste outra qualidade do canal, se a lista tiver.
+
+Assim você decide com base no que viu na sua casa. O site não promete campeonatos específicos nem transmissão sem atraso, então confira os canais que interessam durante o teste. Se continuar, os períodos e valores estão em [planos](/planos).
+
+## Quando falar com o suporte
+
+Fale com o suporte se a diferença for muito grande, se aparecer só em alguns canais ou se continuar depois de reabrir o canal e conferir a rede. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Informe o canal, o horário, o aparelho, o aplicativo, se está no Wi-Fi ou no cabo e com o que você comparou. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
