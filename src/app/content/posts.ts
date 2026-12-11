@@ -1417,4 +1417,96 @@ Assim você decide com base no que viu na sua casa. O site não promete campeona
 Fale com o suporte se a diferença for muito grande, se aparecer só em alguns canais ou se continuar depois de reabrir o canal e conferir a rede. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Informe o canal, o horário, o aparelho, o aplicativo, se está no Wi-Fi ou no cabo e com o que você comparou. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-sem-som-ou-audio-atrasado",
+    path: "/blog/iptv-sem-som-ou-audio-atrasado",
+    title: "IPTV sem som ou com áudio atrasado: como resolver | Coffee Play",
+    description:
+      "A imagem aparece, mas o som some ou chega fora de hora? Veja o que conferir na TV, no aplicativo e na rede para resolver o áudio do IPTV, passo a passo.",
+    h1: "IPTV sem som ou com áudio atrasado: como resolver",
+    eyebrow: "Guia",
+    intro:
+      "A imagem está ali, nítida, mas o som não vem. Ou vem, só que a boca se mexe de um jeito e a voz chega de outro. Esse tipo de defeito dá a impressão de que a lista quebrou, quando quase sempre ele nasce num ajuste simples da TV, do aplicativo ou da caixa de som. Este guia põe os testes em ordem, do mais rápido ao mais trabalhoso.",
+    related: [
+      relatedBase.travando,
+      { href: "/blog/iptv-nao-abre", label: "IPTV não abre" },
+      relatedBase.apps,
+      relatedBase.teste,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Primeiro, descubra qual é o seu caso
+
+Som e imagem não falham do mesmo jeito, e cada defeito aponta para um lugar diferente. Antes de mexer em qualquer coisa, observe o que acontece e anote.
+
+- Sem som em todos os canais: costuma ser ajuste da TV, da caixa de som ou do aplicativo.
+- Sem som em um canal só: o problema tende a estar naquele canal, e não na sua casa.
+- Som cortando e voltando: lembra o travamento, e o caminho é o da rede.
+- Som fora de sincronia: a voz chega antes ou depois da imagem.
+- Som diferente em filmes e em jogos: pode ser o formato de áudio que o aparelho recebe.
+
+Com esse retrato em mãos, o resto fica mais curto. Se a imagem também congela, vale ler antes o guia de [IPTV travando](/blog/iptv-travando), porque aí o defeito é de entrega e não de áudio.
+
+## Testes de um minuto
+
+Parece óbvio, e por isso mesmo muita gente pula. Faça estes passos antes de qualquer outro.
+
+- Confira se a TV ou o aplicativo não está no mudo e se o volume do controle e o da própria TV estão acima de zero.
+- Troque de canal e depois de aplicativo ou aparelho, se tiver outro por perto. Se outro canal tem som, o primeiro é que está com defeito.
+- Feche o canal e abra de novo. Reiniciar o aplicativo resolve mais casos do que parece.
+- Desligue o aparelho da tomada por alguns instantes e ligue outra vez, para zerar a memória dele.
+
+Se o som voltou, ótimo. Se não, siga para a saída de áudio.
+
+## A saída de áudio da TV ou da caixa
+
+Muita TV deixa escolher por onde o som sai: alto-falante interno, saída óptica, HDMI ARC, fones, caixa de som ou barra de som. Se você ligou uma barra de som e depois desligou, a TV pode continuar mandando o áudio para uma saída que já não existe. O resultado é imagem perfeita e silêncio total.
+
+Entre no menu de som da TV e confira qual saída está marcada. Volte para o alto-falante da TV para testar. Se o som aparecer, o problema é a conexão com a barra ou com o receptor, e o cabo HDMI ou óptico pode estar mal encaixado. Depois de resolver, escolha de novo a saída certa.
+
+No caso de uma TV Box ou de um Fire Stick, o menu de som fica no próprio aparelho, e não só na TV. Os dois podem estar com opções diferentes. Os caminhos de cada aparelho estão em [instalação](/instalacao).
+
+## O formato de áudio
+
+Alguns canais e filmes trazem som em formatos mais avançados, como o surround. Se a sua TV ou a sua barra de som não aceita esse formato, o resultado pode ser silêncio, chiado ou volume muito baixo, mesmo com tudo ligado.
+
+O teste é mudar o formato de saída no menu de som, trocando a opção automática por PCM ou estéreo, quando houver. O nome das opções muda de um aparelho para outro, e o Coffee Play não publica um padrão de áudio por canal, então o que vale é o teste na sua TV. Mude uma opção de cada vez e anote o ajuste original para poder desfazer.
+
+## Faixa de áudio e idioma no aplicativo
+
+Alguns players mostram mais de uma faixa de áudio por canal, como o idioma original ou o dublado. Se a faixa escolhida está vazia, o canal fica sem som mesmo estando tudo certo. Abra o menu de áudio ou de idioma do aplicativo durante a reprodução e troque de faixa.
+
+Esse menu e o seu nome mudam conforme o aplicativo. Se você ainda não sabe qual usar, veja a comparação entre [Smarters, TiviMate e XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv) e a página de [apps](/apps). O Coffee Play não exige um player único, e o mesmo teste pode ser feito em dois deles para saber se o defeito é do aplicativo ou do canal.
+
+## Quando o som chega fora de sincronia
+
+A voz atrasada em relação à boca costuma aparecer em três situações.
+
+- Aparelho sobrecarregado: com muitos aplicativos abertos, o processamento do vídeo e do som perde o compasso. Feche os outros aplicativos e reinicie.
+- Barra de som ou receptor: o som passa por mais um aparelho e chega depois. Muitas TVs e barras têm um ajuste de atraso de áudio, também chamado de sincronia labial. Vá aos poucos, de pequeno em pequeno, e anote o valor de antes.
+- Rede oscilando: quando o vídeo engasga, o som e a imagem podem se separar. Aproxime o roteador, use cabo se o aparelho tiver entrada e pause downloads. A explicação do mínimo de [10 Mega](/blog/internet-para-iptv-4k) e da folga necessária para o 4K está no guia de internet.
+
+Teste sem a barra de som, usando só o alto-falante da TV. Se a sincronia voltar, o ajuste é na barra. Se continuar igual, o defeito vem da imagem, do aplicativo ou da rede.
+
+## Quando o problema é só um canal
+
+Se apenas um canal está sem som ou com som estranho e todos os outros estão normais, o ajuste de casa dificilmente vai resolver. Anote o nome, o horário e o aparelho, e confira se o defeito se repete em outro aplicativo. Nem toda falha de áudio vem da sua casa.
+
+Antes de ir ao suporte, confirme se o canal abre direito. Se ele nem abre, o guia de [IPTV não abre](/blog/iptv-nao-abre) cobre a lista, o login e a tela preta.
+
+## Duas telas ao mesmo tempo
+
+Os planos padrão do Coffee Play são para 1 tela. Se o mesmo login está aberto na sala e no quarto, uma das duas pode ficar sem som ou sem imagem. Feche uma antes de abrir a outra e teste de novo. Mais detalhes em [IPTV em duas TVs](/blog/iptv-em-duas-tvs).
+
+## Faça o teste antes de assinar
+
+Quem ainda não assinou pode usar o [teste grátis de 4 horas](/teste-gratis) para checar o áudio na própria TV e no próprio aplicativo, com a barra de som ligada ou desligada, do jeito que vai usar no dia a dia. Experimente um canal de esporte, um de filme e um de notícia, para ver se o som se comporta igual nos três. Se gostar, os períodos e valores estão em [planos](/planos).
+
+## Quando falar com o suporte
+
+Fale com o suporte se o som continuar ausente depois de trocar a saída, o formato e o aplicativo, ou se o defeito aparecer só em alguns canais. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o canal, o horário, o aparelho, o aplicativo, se há barra de som e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
