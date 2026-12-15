@@ -1509,4 +1509,87 @@ Quem ainda não assinou pode usar o [teste grátis de 4 horas](/teste-gratis) pa
 Fale com o suporte se o som continuar ausente depois de trocar a saída, o formato e o aplicativo, ou se o defeito aparecer só em alguns canais. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o canal, o horário, o aparelho, o aplicativo, se há barra de som e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-wifi-ou-cabo-de-rede",
+    path: "/blog/iptv-wifi-ou-cabo-de-rede",
+    title: "IPTV no Wi-Fi ou no cabo de rede: qual escolher | Coffee Play",
+    description:
+      "O IPTV funciona melhor no Wi-Fi ou no cabo de rede? Veja quando cada um serve, como melhorar o sinal e como testar na sua casa antes de assinar.",
+    h1: "IPTV no Wi-Fi ou no cabo de rede: qual escolher",
+    eyebrow: "Guia",
+    intro:
+      "A imagem falha só na TV do quarto, só à noite ou só quando alguém liga o micro-ondas. Antes de culpar a lista, vale olhar por onde a internet chega ao aparelho. Wi-Fi e cabo de rede entregam o mesmo serviço, mas se comportam de um jeito bem diferente quando a casa fica cheia de gente e de aparelhos conectados.",
+    related: [
+      relatedBase.travando,
+      relatedBase.internet,
+      relatedBase.aparelho,
+      relatedBase.teste,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## A diferença em poucas linhas
+
+O cabo de rede leva a internet por um fio direto do roteador até o aparelho. O Wi-Fi leva pelo ar, e o ar é compartilhado com vizinhos, paredes, celulares e outros aparelhos da casa. Por isso o cabo costuma ser mais estável, e o Wi-Fi costuma ser mais prático.
+
+Isso não quer dizer que Wi-Fi não funcione. Muita gente assiste sem problema por ele. A regra útil é outra: quanto mais difícil é o ambiente, maior a chance de o cabo fazer diferença. O Coffee Play informa a exigência de pelo menos 10 Mega de internet. Essa velocidade precisa chegar de forma estável ao aparelho, e não só aparecer num teste feito ao lado do roteador.
+
+## Quando o cabo costuma valer a pena
+
+Pense no cabo quando a TV fica longe do roteador, quando há paredes grossas no caminho ou quando o aparelho fica fixo, como a TV da sala. Também ajuda em casas com muitos aparelhos conectados ao mesmo tempo e em dias de jogo ao vivo, em que qualquer engasgo estraga o lance.
+
+- TV ou TV Box que nunca sai do lugar.
+- Canais em 4K, que pedem mais folga de rede. O guia de [qual internet preciso para IPTV 4K](/blog/internet-para-iptv-4k) explica essa margem.
+- Casa com vários celulares, computadores e câmeras ligados ao mesmo Wi-Fi.
+- Problema que aparece sempre no mesmo horário.
+
+Nem todo aparelho tem entrada para cabo. Alguns modelos de TV, TV Box e Fire Stick têm, outros não, e há os que precisam de um adaptador vendido à parte. O Coffee Play não publica uma lista de aparelhos com essa entrada, então confira no manual ou na caixa do seu. Para escolher o aparelho, veja também [o melhor aparelho para IPTV](/blog/melhor-aparelho-para-iptv).
+
+## Quando o Wi-Fi resolve bem
+
+O Wi-Fi é a saída natural para o celular, o tablet e o notebook, e muitas vezes para uma TV perto do roteador, sem parede no meio. Se o aparelho está no mesmo cômodo do roteador e a imagem roda sem engasgos, não há motivo para mexer.
+
+O ponto de atenção é a distância. Quanto mais longe e quanto mais paredes, mais fraco o sinal chega, e o player passa a parar para recarregar. A imagem não precisa cair para você perceber: um canal que abre devagar ou que perde qualidade de repente já sugere sinal fraco.
+
+## Como melhorar o Wi-Fi sem comprar nada
+
+Antes de gastar, tente o que está ao seu alcance. Mude uma coisa de cada vez e teste, para saber o que funcionou.
+
+- Aproxime o roteador da TV ou deixe-o em um ponto alto e aberto, longe de armário, espelho e aquário.
+- Reinicie o roteador desligando da tomada por um instante. Faça isso fora do horário de jogo.
+- Pause downloads, atualizações e vídeos em outros aparelhos enquanto assiste.
+- Se o roteador tem duas redes, uma de 2,4 GHz e outra de 5 GHz, teste a segunda perto dele. Em geral ela tem menos interferência, mas alcança menos longe.
+- Se o roteador está longe de tudo, lembre que cada parede reduz o sinal.
+
+Os nomes e os menus mudam de um roteador para outro, e o Coffee Play não controla o equipamento da sua operadora. Se tiver dúvida sobre um ajuste, anote como estava antes, para poder desfazer.
+
+## Opções no meio do caminho
+
+Se o cabo não chega até a TV e o Wi-Fi falha, ainda existem soluções intermediárias, que você pode pesquisar com o fabricante ou com sua operadora de internet: repetidores de sinal, redes em malha e adaptadores que levam a internet pela rede elétrica da casa. Cada uma tem vantagens e limites, e o resultado depende da casa. Só vale comprar depois de medir o problema, e nunca como primeiro passo.
+
+## Como testar na sua casa
+
+O teste mais honesto é no próprio aparelho, no próprio cômodo e no horário em que você costuma assistir.
+
+- Abra um canal ao vivo e deixe rodar por alguns minutos no Wi-Fi.
+- Repita no horário de maior uso da casa, e em um canal de esporte, que costuma mostrar o problema primeiro.
+- Se possível, ligue o cabo e compare a mesma coisa.
+- Anote se o travamento some, diminui ou continua igual.
+
+Se continuar igual nos dois, o defeito provavelmente não é a conexão da casa, e o próximo passo é outro. O guia de [IPTV travando](/blog/iptv-travando) separa as causas, e o de [IPTV não abre](/blog/iptv-nao-abre) cobre lista, login e tela preta.
+
+## Faça isso antes de assinar
+
+Quem ainda não assinou pode usar o [teste grátis de 4 horas](/teste-gratis) para medir tudo isso na sua casa. Peça num dia e horário em que a rede costuma estar mais cheia, use o aparelho que você vai usar de verdade e compare Wi-Fi e cabo, se der. O site não promete resultado por tipo de conexão, então a conclusão tem de vir do seu teste. Se gostar, os períodos e valores estão em [planos](/planos), e o caminho de cada aparelho está em [instalação](/instalacao).
+
+## Duas TVs na mesma casa
+
+Os planos padrão do Coffee Play são para 1 tela. Se você abre o mesmo login em duas TVs ao mesmo tempo para comparar o Wi-Fi com o cabo, uma das duas pode cair, e o teste fica confuso. Feche uma antes de abrir a outra. Mais detalhes em [IPTV em duas TVs](/blog/iptv-em-duas-tvs).
+
+## Quando falar com o suporte
+
+Fale com o suporte se o problema continuar depois de testar no cabo, se aparecer em todos os canais ou se só acontecer em alguns. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o aparelho, o aplicativo, se está no Wi-Fi ou no cabo, o horário e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
