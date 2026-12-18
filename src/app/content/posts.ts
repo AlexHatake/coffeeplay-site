@@ -1598,7 +1598,7 @@ Fale com o suporte se o problema continuar depois de testar no cabo, se aparecer
     path: "/blog/iptv-imagem-pixelada-ou-borrada",
     title: "IPTV com imagem pixelada ou borrada: como melhorar | Coffee Play",
     description:
-      "A imagem do IPTV aparece com quadradinhos, borrada ou com pouca nitidez? Veja o que conferir no canal, na TV, no aplicativo e na internet para melhorar a qualidade.",
+      "A imagem do IPTV aparece com quadradinhos ou borrada? Veja o que conferir no canal, na TV, no aplicativo e na internet para melhorar a qualidade.",
     h1: "IPTV com imagem pixelada ou borrada: como melhorar",
     eyebrow: "Guia",
     intro:
