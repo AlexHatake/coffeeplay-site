@@ -1592,4 +1592,96 @@ Os planos padrão do Coffee Play são para 1 tela. Se você abre o mesmo login e
 Fale com o suporte se o problema continuar depois de testar no cabo, se aparecer em todos os canais ou se só acontecer em alguns. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o aparelho, o aplicativo, se está no Wi-Fi ou no cabo, o horário e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "iptv-imagem-pixelada-ou-borrada",
+    path: "/blog/iptv-imagem-pixelada-ou-borrada",
+    title: "IPTV com imagem pixelada ou borrada: como melhorar | Coffee Play",
+    description:
+      "A imagem do IPTV aparece com quadradinhos ou borrada? Veja o que conferir no canal, na TV, no aplicativo e na internet para melhorar a qualidade.",
+    h1: "IPTV com imagem pixelada ou borrada: como melhorar",
+    eyebrow: "Guia",
+    intro:
+      "O canal abre, o som está certo, mas a imagem parece desfocada, cheia de quadradinhos ou com cores esquisitas. Isso é diferente de travar: a transmissão segue firme, só que a qualidade não está à altura da sua TV. Na maior parte das vezes a causa está em um ajuste simples, no canal escolhido ou na rede, e dá para descobrir qual é com alguns testes na ordem certa.",
+    related: [
+      relatedBase.travando,
+      relatedBase.internet,
+      { href: "/blog/iptv-wifi-ou-cabo-de-rede", label: "IPTV no Wi-Fi ou no cabo" },
+      relatedBase.teste,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Pixelada, borrada ou desbotada: o que você está vendo
+
+Cada defeito aponta para um lugar diferente, então vale descrever antes de testar.
+
+- Quadradinhos em blocos, principalmente em cenas de movimento: costuma ter relação com a rede ou com a qualidade que chega ao aparelho.
+- Imagem macia, sem detalhe, como se estivesse fora de foco: pode ser a qualidade do próprio canal ou o modo de imagem da TV.
+- Cores lavadas ou escuras demais: quase sempre é ajuste da TV.
+- Bordas serrilhadas e texto ilegível: lembra uma imagem pequena esticada em uma tela grande.
+- A imagem melhora e piora sozinha: sinal de que a internet oscila, e aí o guia de [IPTV travando](/blog/iptv-travando) ajuda a separar as causas.
+
+Anote também se o defeito aparece em todos os canais ou só em um. Essa informação poupa muito tempo mais adiante.
+
+## Nem todo canal tem a mesma qualidade
+
+Esta é a primeira coisa a descartar. Os canais de uma lista não chegam todos na mesma qualidade, porque cada transmissão sai de uma origem diferente. Um canal pode estar nítido e o do lado, mais fraco, na mesma TV e no mesmo minuto. O Coffee Play não publica a resolução de cada canal, e por isso o teste de comparação é seu: abra três ou quatro canais diferentes e veja se o problema se repete.
+
+Se só um canal está ruim e os demais estão bons, o defeito não é da sua casa nem do aparelho. Anote o nome e o horário para levar ao suporte. Se todos estão ruins, siga para os próximos passos.
+
+## O modo de imagem da TV
+
+Muitas TVs trazem modos como cinema, esporte, dinâmico e jogo, e alguns suavizam ou realçam demais a imagem. Um modo com redução de ruído muito forte pode deixar tudo borrado, e um com realce exagerado cria bordas duras e chiado.
+
+- Entre no menu de imagem e troque o modo por um mais neutro, como o padrão ou o cinema.
+- Desligue, por um teste, os recursos de suavização de movimento e de redução de ruído, se existirem.
+- Confira se a TV não está em um modo de economia de energia, que reduz brilho e contraste.
+
+Os nomes mudam de marca para marca, e o Coffee Play não controla a configuração da sua TV. Anote como estava antes de cada mudança, para poder desfazer, e mude uma opção de cada vez.
+
+## A qualidade que o aplicativo está usando
+
+Alguns aplicativos de IPTV escolhem sozinhos o tamanho da imagem, e outros deixam você ajustar o modo de exibição. Se o player está esticando uma imagem pequena para preencher a tela, ela parece borrada mesmo com tudo certo.
+
+Abra as configurações do player durante a reprodução e procure opções de proporção da tela, de decodificador e de qualidade. Troque uma de cada vez. Se você tem mais de um aplicativo instalado, teste o mesmo canal nos dois: se um deles mostra a imagem melhor, o defeito estava no player. A comparação entre [Smarters, TiviMate e XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv) e a página de [apps](/apps) ajudam a escolher.
+
+## Internet: o motivo mais comum dos quadradinhos
+
+Quando a rede não entrega dados na velocidade que o canal pede, o player tem de simplificar a imagem para não parar, e aparecem os quadradinhos. É o chamado pixelamento por falta de folga na conexão. O Coffee Play informa a exigência de pelo menos 10 Mega de internet, e essa velocidade precisa chegar de forma estável ao aparelho, e não só aparecer em um teste ao lado do roteador.
+
+- Pause downloads, atualizações e vídeos em outros aparelhos enquanto assiste.
+- Aproxime o roteador da TV ou deixe-o em um ponto aberto e alto.
+- Se a TV tem entrada para cabo de rede, teste com o cabo e compare.
+- Repita o teste no horário em que a casa está mais cheia.
+
+O guia sobre [IPTV no Wi-Fi ou no cabo de rede](/blog/iptv-wifi-ou-cabo-de-rede) detalha como comparar os dois, e o de [qual internet preciso para IPTV 4K](/blog/internet-para-iptv-4k) explica a folga necessária para imagens mais pesadas.
+
+## O cabo e a entrada HDMI
+
+Um cabo HDMI antigo, dobrado ou mal encaixado pode causar chuvisco, cintilação ou perda de cor. Troque a entrada da TV, encaixe o cabo com firmeza e, se tiver outro cabo, teste com ele. No caso de uma TV Box ou de um Fire Stick ligado atrás da TV, confira também se ele não está esquentando demais ou sendo alimentado por uma porta USB fraca da própria TV. Se o aparelho tem fonte própria, use-a.
+
+## O aparelho também conta
+
+Aparelhos antigos ou com a memória cheia têm mais dificuldade de decodificar imagens mais pesadas, e o resultado pode ser uma imagem com perda de detalhe ou com falhas visuais. Feche aplicativos que você não usa, reinicie o aparelho desligando da tomada por alguns instantes e verifique se há atualizações do sistema. O guia do [melhor aparelho para IPTV](/blog/melhor-aparelho-para-iptv) ajuda a comparar as opções, e o caminho de cada um está em [instalação](/instalacao).
+
+Se o aparelho for muito limitado, não existe ajuste que o transforme em outro. Nesse caso, testar em outro aparelho é a forma mais direta de saber se o defeito está nele.
+
+## A resolução da TV e o que ela consegue mostrar
+
+Uma TV pode ter uma tela grande e, mesmo assim, receber uma imagem pequena. Quanto maior a tela, mais evidente fica a falta de detalhe de uma transmissão em qualidade menor. Por isso um canal que parece aceitável no celular pode parecer borrado na TV da sala. Isso é natural e não indica defeito, mas explica por que o mesmo canal agrada em um aparelho e decepciona em outro.
+
+## Faça o teste antes de assinar
+
+Quem ainda não assinou pode usar o [teste grátis de 4 horas](/teste-gratis) para avaliar a imagem na própria TV, com o próprio aplicativo e a própria internet. Abra um canal de esporte, um de filme e um de notícia, no horário em que você costuma assistir, e compare. O site não promete uma qualidade de imagem por canal, então a conclusão vem do seu teste. Se gostar, os períodos e valores estão em [planos](/planos).
+
+## Duas TVs ao mesmo tempo
+
+Os planos padrão do Coffee Play são para 1 tela. Se o mesmo login está aberto em duas TVs, uma delas pode ficar com problemas. Feche uma antes de testar a outra. Mais detalhes em [IPTV em duas TVs](/blog/iptv-em-duas-tvs).
+
+## Quando falar com o suporte
+
+Fale com o suporte se o defeito continuar depois de testar outros canais, outro aplicativo e a rede, ou se aparecer em apenas alguns canais. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o aparelho, o aplicativo, o nome do canal, o horário, se está no Wi-Fi ou no cabo e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
 ];
