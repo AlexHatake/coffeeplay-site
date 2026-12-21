@@ -199,10 +199,10 @@ export const HUB_DESCRIPTION =
   "Não importa o aparelho: veja como usar o Coffee Play na Smart TV, Android, TV Box, Fire Stick, celular e PC. Internet de 10 Mega e suporte no WhatsApp.";
 export const HUB_H1 = "Onde instalar o Coffee Play";
 
-export const TESTE_TITLE = "Teste Grátis de 4 Horas | Coffee Play";
+export const TESTE_TITLE = "Teste IPTV Grátis de 4 Horas | Coffee Play";
 export const TESTE_DESCRIPTION =
   "O Coffee Play oferece teste grátis de 4 horas. Peça no WhatsApp, receba o acesso na hora e confira a qualidade e a grade antes de assinar, sem fidelidade.";
-export const TESTE_H1 = "Teste grátis de 4 horas";
+export const TESTE_H1 = "Teste IPTV grátis de 4 horas";
 
 export const BLOG_TITLE = "Guias de IPTV | Coffee Play";
 export const BLOG_DESCRIPTION =

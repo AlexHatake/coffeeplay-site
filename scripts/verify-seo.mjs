@@ -324,7 +324,7 @@ await check("/instalacao/android-tv-box", 200, "MXQ");
 await check("/instalacao/fire-stick", 200, "Fire Stick");
 await check("/instalacao/celular", 200, "Chromecast");
 await check("/instalacao/pc", 200, "Windows");
-await check("/teste-gratis", 200, "Teste grátis de 4 horas");
+await check("/teste-gratis", 200, "Teste IPTV grátis de 4 horas");
 await check("/blog", 200, "Guias sobre IPTV");
 await check("/blog/iptv-travando", 200, "IPTV travando: como resolver");
 await check("/blog/m3u-ou-xtream-codes", 200, "Xtream Codes");
