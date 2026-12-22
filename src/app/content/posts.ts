@@ -1684,4 +1684,93 @@ Os planos padrão do Coffee Play são para 1 tela. Se o mesmo login está aberto
 Fale com o suporte se o defeito continuar depois de testar outros canais, outro aplicativo e a rede, ou se aparecer em apenas alguns canais. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Diga o aparelho, o aplicativo, o nome do canal, o horário, se está no Wi-Fi ou no cabo e o que você já testou. As respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
+  {
+    kind: "article",
+    slug: "o-que-testar-no-teste-gratis-de-iptv",
+    path: "/blog/o-que-testar-no-teste-gratis-de-iptv",
+    title: "O que testar no teste grátis de IPTV de 4 horas | Coffee Play",
+    description:
+      "Vai pedir um teste grátis de IPTV? Veja o que conferir nas 4 horas: canais, horários, aparelho, internet e guia de programação, antes de assinar.",
+    h1: "O que testar no teste grátis de IPTV de 4 horas",
+    eyebrow: "Guia",
+    intro:
+      "Quatro horas passam rápido, principalmente se você abrir o teste e ficar apenas rodando os canais sem rumo. Quem testa com um roteiro descobre mais e decide com segurança. Este guia mostra o que conferir, em que ordem e em qual horário, para que o teste responda à pergunta que importa: isso funciona na minha TV, na minha internet e com o que eu gosto de assistir?",
+    related: [
+      relatedBase.teste,
+      relatedBase.planos,
+      relatedBase.escolher,
+      { href: "/blog/epg-guia-de-programacao-iptv", label: "Guia de programação (EPG)" },
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Para que serve o teste
+
+O teste existe para você avaliar antes de pagar. O site informa que o Coffee Play oferece um [teste grátis de 4 horas](/teste-gratis) para conferir a qualidade e a grade de canais antes de assinar. O pedido é feito pelo WhatsApp e os dados de acesso chegam no WhatsApp ou no e-mail. Não há, no site, um segundo prazo de teste nem uma lista fixa de canais prometida para ele: vale o que o acesso abrir na sua tela. Por isso o teste só ajuda se for feito no cenário real de uso.
+
+## Antes de pedir: prepare o cenário
+
+A pior forma de testar é no aparelho errado. Se a ideia é assistir na TV da sala, peça e use o teste nela, e não no celular do trabalho.
+
+- Escolha o aparelho em que você vai assistir de verdade: Smart TV, TV Box, Fire Stick, celular ou computador. A página de [instalação](/instalacao) mostra os aparelhos compatíveis e o caminho de cada um.
+- Confirme a internet. O site informa a exigência de pelo menos 10 Mega e um aparelho compatível.
+- Escolha um horário em que você costuma assistir. Testar às 10 da manhã de um dia útil não mostra como a rede se comporta no sábado à noite, com a casa cheia.
+- Deixe o aplicativo já instalado, se possível. Se tiver dúvida sobre qual usar, o comparativo de [Smarters, TiviMate e XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv) ajuda, e a página de [apps](/apps) traz os detalhes de cada um.
+
+Como o teste conta tempo, vale não gastar as primeiras horas instalando e configurando sem pressa. Instale antes e use as quatro horas para avaliar.
+
+## Teste 1: abra o que você realmente assiste
+
+Faça uma lista curta, de cabeça, do que a sua casa vê: jogos de futebol, canais de notícia, filmes, séries, desenho para as crianças, canais de esporte específicos. Depois procure cada item no teste. O Coffee Play informa que tem guia de programação, filmes e séries on demand e canais em 4K, Full HD, HD e SD, mas ele não publica a lista completa nem a quantidade de canais, e por isso a conferência é sua.
+
+Se você quer saber como localizar esporte, filmes e séries, o guia de [como achar esporte, filmes e séries](/blog/esporte-filmes-e-series) mostra o caminho. Anote o que encontrou e o que sentiu falta. Essa anotação vale mais do que qualquer promessa de catálogo.
+
+## Teste 2: a qualidade da imagem
+
+Abra canais de tipos diferentes, porque a qualidade varia de um canal para outro. Compare pelo menos um de esporte, um de filme e um de notícia. Preste atenção em cenas com movimento, como uma bola em campo ou uma câmera panorâmica, que são as mais exigentes.
+
+- A imagem está nítida ou parece esticada?
+- Aparecem quadradinhos quando há movimento?
+- As cores estão naturais na sua TV?
+
+Se algo parecer estranho, antes de concluir que o problema é do serviço, confira o ajuste da TV e a rede. O guia de [imagem pixelada ou borrada](/blog/iptv-imagem-pixelada-ou-borrada) explica como separar uma coisa da outra.
+
+## Teste 3: estabilidade ao longo das horas
+
+Um canal que abre bem nos primeiros minutos pode se comportar diferente depois de uma hora. Deixe o teste rodar por boa parte das quatro horas, sem ficar trocando de canal o tempo todo, e observe:
+
+- se a imagem congela ou o canal fecha sozinho;
+- se o som e a imagem seguem juntos;
+- se o aparelho esquenta demais ou fica lento;
+- se a qualidade cai quando outras pessoas usam a internet.
+
+Se houver travamentos, o guia de [IPTV travando](/blog/iptv-travando) ajuda a descobrir se a causa é a rede, o aparelho ou o uso de mais de uma tela. Para o Wi-Fi, vale ler [IPTV no Wi-Fi ou no cabo de rede](/blog/iptv-wifi-ou-cabo-de-rede).
+
+## Teste 4: um jogo ao vivo, se houver
+
+Esporte ao vivo é o uso que mais expõe os problemas de rede. Se houver uma partida durante o teste, assista a um trecho. Veja se a imagem segura nos momentos de ação e se o atraso em relação a outra transmissão incomoda você. Um pequeno atraso em relação ao jogo ao vivo é comum em transmissões pela internet, e o guia sobre [atraso no jogo ao vivo](/blog/iptv-atraso-no-jogo-ao-vivo) explica o que dá para ajustar.
+
+## Teste 5: o guia de programação e a navegação
+
+Não adianta ter canais se achá-los dá trabalho. Use o guia de programação (EPG) para ver o que está passando e o que vem depois, e veja se a navegação do aplicativo é confortável com o controle da TV. O guia sobre o [EPG no IPTV](/blog/epg-guia-de-programacao-iptv) explica como ele funciona e por que, às vezes, o horário ou o nome de um programa aparece diferente do que está no ar.
+
+Peça a quem mais usa a TV na casa para mexer um pouco também. O teste é para a família toda, e a opinião de quem vai usar no dia a dia pesa.
+
+## Teste 6: o suporte
+
+Se algo der errado durante o teste, use o suporte. O atendimento é no WhatsApp (21) 98799-8271, 24 horas. Descreva o aparelho, o aplicativo, o canal e o horário, e observe como foi a resposta. Esse contato mostra um pouco de como seria o atendimento depois da assinatura. Para dúvidas rápidas, as [dúvidas frequentes](/faq) trazem respostas curtas.
+
+## Cuidados durante o teste
+
+- Use o acesso de teste em um aparelho de cada vez. Os planos padrão do Coffee Play são para 1 tela, e abrir o mesmo acesso em duas TVs pode causar falhas. O guia de [IPTV em duas TVs](/blog/iptv-em-duas-tvs) explica as telas.
+- Não compartilhe os dados de acesso com outras pessoas.
+- Para saber o que observar antes de assinar qualquer serviço, leia [como escolher um IPTV confiável](/blog/como-escolher-iptv) e [IPTV é seguro? Cuidados ao assinar](/blog/iptv-e-seguro).
+
+## E depois do teste
+
+Com as anotações em mãos, a decisão fica simples. Se a imagem, os canais e a estabilidade serviram, veja os períodos e valores em [planos](/planos) ou em [comprar IPTV](/comprar-iptv). A renovação é manual, e o pagamento informado é PIX, cartão de crédito ou boleto. Se algo não agradou, você terá um motivo concreto, em vez de uma impressão vaga. E se ficou uma dúvida, fale com o suporte antes de decidir.
+
+Para pedir o teste, use o botão da página de [teste grátis](/teste-gratis), no aparelho em que você vai assistir.
+`,
+  },
 ];
