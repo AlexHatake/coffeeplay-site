@@ -933,7 +933,7 @@ O que não muda de um player para outro é o casamento dos campos. Se a mensagem
 
 Dez mega é o piso informado pelo site, não uma garantia de 4K com a casa cheia. Meça no próprio celular, no cômodo em que você vai assistir, e não só ao lado do roteador. O número bom na cozinha e ruim no quarto explica muita imagem picotada. A conta entre HD e 4K está em [qual internet para 4K](/blog/internet-para-iptv-4k).
 
-O Coffee Play não publica regra específica sobre dados móveis. A exigência de 10 Mega vale para a conexão, seja qual for. Se você pretende assistir fora do Wi-Fi, o limite do seu plano de dados é com a sua operadora, e este guia não inventa uma franquia nem um consumo por hora. Faça o teste de quatro horas na rede que você realmente vai usar.
+O Coffee Play não publica regra específica sobre dados móveis. A exigência de 10 Mega vale para a conexão, seja qual for. Se você pretende assistir fora do Wi-Fi, o limite do seu plano de dados é com a sua operadora, e este guia não inventa uma franquia nem um consumo por hora. Faça o teste de quatro horas na rede que você realmente vai usar. O guia [IPTV no 4G e no 5G](/blog/iptv-funciona-no-4g-e-5g) mostra como medir o sinal e estimar o gasto.
 
 Canais em SD e HD pedem menos do que um canal em 4K, e o site não diz que todo canal existe nas quatro faixas. Se o 4K corta e o HD segura, o celular está no limite da faixa mais pesada. Assistir tudo em 4K não é obrigatório.
 
@@ -1771,6 +1771,114 @@ Se algo der errado durante o teste, use o suporte. O atendimento é no WhatsApp 
 Com as anotações em mãos, a decisão fica simples. Se a imagem, os canais e a estabilidade serviram, veja os períodos e valores em [planos](/planos) ou em [comprar IPTV](/comprar-iptv). A renovação é manual, e o pagamento informado é PIX, cartão de crédito ou boleto. Se algo não agradou, você terá um motivo concreto, em vez de uma impressão vaga. E se ficou uma dúvida, fale com o suporte antes de decidir.
 
 Para pedir o teste, use o botão da página de [teste grátis](/teste-gratis), no aparelho em que você vai assistir.
+`,
+  },
+  {
+    kind: "article",
+    slug: "iptv-funciona-no-4g-e-5g",
+    path: "/blog/iptv-funciona-no-4g-e-5g",
+    title: "IPTV funciona no 4G e no 5G? O que conferir | Coffee Play",
+    description:
+      "IPTV funciona no 4G e no 5G se a conexão chegar a 10 Mega de forma estável. Veja como medir, calcular o gasto de dados e rotear o celular para a TV.",
+    h1: "IPTV funciona no 4G e no 5G?",
+    eyebrow: "Guia",
+    intro:
+      "Funciona, desde que o sinal entregue velocidade suficiente e não fique oscilando. O IPTV usa a internet, e tanto faz se ela vem do Wi-Fi da casa ou do chip do celular. O que muda na rede móvel é a estabilidade e o gasto da franquia de dados. Veja o que conferir antes de assistir longe do Wi-Fi.",
+    related: [
+      { href: "/blog/iptv-no-celular", label: "IPTV no celular" },
+      relatedBase.internet,
+      relatedBase.travando,
+      relatedBase.teste,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## O que o Coffee Play pede da conexão
+
+A exigência publicada é uma internet de no mínimo 10 Mega e um aparelho compatível: TV, celular, TV Box ou computador. O site não separa Wi-Fi, 4G e 5G, e não tem um plano próprio para rede móvel. Se a conexão do chip chega a esse mínimo no lugar em que você está, a condição é a mesma de uma internet fixa.
+
+O símbolo no alto da tela não garante essa velocidade. Ele diz a que tipo de rede o celular se conectou, não quanto ela entrega naquele minuto. Um 4G com bom sinal pode servir melhor do que um 5G fraco, na borda da cobertura.
+
+## 4G ou 5G: o que muda para assistir
+
+O 5G costuma ter mais velocidade disponível, o que ajuda em canais de qualidade mais alta e em locais com muita gente conectada. O 4G também atende quando o sinal está firme. Para um canal ao vivo, manter a velocidade importa mais do que atingir um pico alto por um segundo.
+
+Se o celular fica alternando entre 5G e 4G e a imagem para a cada troca, faça um teste: nas configurações de rede móvel, quando o aparelho permitir, deixe só o 4G por alguns minutos. Se o canal firmar, o problema era a troca de rede. Depois volte ao ajuste normal.
+
+## Meça antes de abrir o canal
+
+Desligue o Wi-Fi para ter certeza de que a medição é do chip e faça um teste de velocidade no lugar exato em que vai assistir. Dentro do quarto e na varanda, o resultado pode ser bem diferente.
+
+- Repita o teste três vezes, com um intervalo curto.
+- Olhe a velocidade de download, que é a que traz o vídeo.
+- Compare os resultados: 40, 38 e 42 Mega indicam uma rede estável; 40, 6 e 25 avisam que a imagem pode parar.
+- Meça no horário em que você pretende assistir, porque a rede móvel fica mais disputada em certos períodos.
+
+O próprio teste de velocidade consome dados. Se a sua franquia é pequena, não repita sem necessidade.
+
+## Quanto o IPTV gasta de dados
+
+O Coffee Play não publica o consumo por canal, e ele varia com a qualidade da transmissão. Dá para fazer uma conta de referência: cada 1 Mega de velocidade usado sem parar durante uma hora equivale a cerca de 0,45 GB.
+
+- Uma transmissão que use 2 Mega gasta perto de 0,9 GB por hora.
+- Uma que use 5 Mega gasta perto de 2,25 GB por hora.
+- Uma que use 10 Mega gasta perto de 4,5 GB por hora.
+
+Esses números são só a conversão matemática, não uma medição dos canais do Coffee Play. Os 10 Mega são a velocidade mínima pedida para a conexão, e não quer dizer que todo canal use isso o tempo todo.
+
+Para saber o seu gasto real, abra nas configurações do celular a tela de uso de dados por aplicativo, anote o valor do player, assista por 15 minutos na rede móvel e veja quanto aumentou. Multiplique por quatro e você tem uma estimativa por hora, no canal e na qualidade que você usa.
+
+## Como gastar menos
+
+- Prefira um canal em SD ou HD quando houver essa opção. Na tela do celular, a diferença para o 4K aparece bem menos do que em uma TV grande.
+- Feche o player ao terminar. Bloquear a tela nem sempre encerra a reprodução.
+- Pause backup de fotos e atualizações de aplicativos enquanto estiver fora do Wi-Fi.
+- Ative no celular o aviso de limite de dados, se ele existir no seu modelo.
+
+Se o player só para quando está fora do Wi-Fi, veja também a economia de dados do aparelho. Esse recurso pode restringir aplicativos na rede móvel. Libere o player ou desligue a economia durante o teste.
+
+## Atenção ao plano da operadora
+
+A franquia, o preço do pacote extra e o que acontece quando os dados acabam dependem do seu contrato. Em alguns planos a velocidade cai, em outros a conexão para até a renovação. Confira isso no aplicativo da operadora antes de um jogo inteiro. Aplicativos com uso liberado também são definidos por ela, então não conte com o player de IPTV nessa lista sem confirmar.
+
+## Usar o celular como internet da TV
+
+Dá para rotear o 4G ou o 5G do celular e conectar a Smart TV, a TV Box ou o Fire Stick nessa rede. É útil quando a internet da casa caiu, em uma viagem ou em um lugar sem Wi-Fi.
+
+- Ligue o ponto de acesso, ou roteador Wi-Fi, nas configurações do celular.
+- Deixe o celular perto da TV e na tomada, porque o roteamento gasta bateria e esquenta o aparelho.
+- Conecte a TV à rede criada pelo celular, com a senha que aparece nele.
+- Desconecte outros aparelhos que não estejam em uso.
+- Abra um canal em HD antes de tentar um em 4K.
+
+Confirme com a operadora se o seu plano permite rotear. Lembre também que uma TV grande convida a escolher qualidade mais alta, e o gasto sobe junto. Para o uso diário na sala, uma internet fixa costuma ser mais previsível; o guia de [Wi-Fi ou cabo de rede](/blog/iptv-wifi-ou-cabo-de-rede) ajuda nessa parte.
+
+## Na rua, no ônibus e na viagem
+
+Em movimento, o celular troca de antena várias vezes, e o sinal pode sumir em túnel, estrada e garagem. Um canal ao vivo sente cada falha, porque não há muito vídeo guardado para cobrir o buraco. Parado e com bom sinal, a chance de assistir sem pausas é maior.
+
+Se você só quer acompanhar um jogo, escolha um canal mais leve e evite trocar toda hora. Quando o lance chega depois do grito do vizinho, a explicação está em [atraso no jogo ao vivo](/blog/iptv-atraso-no-jogo-ao-vivo).
+
+## Uma tela continua sendo uma tela
+
+Os planos padrão do Coffee Play são para 1 tela. Assistir no 4G enquanto alguém usa o mesmo acesso na TV de casa são duas reproduções, mesmo em redes diferentes, e uma delas pode cair. Feche o aplicativo da TV antes de sair. Para usar as duas ao mesmo tempo, consulte os pontos adicionais, explicados em [IPTV em duas TVs](/blog/iptv-em-duas-tvs).
+
+## Travou no 4G ou no 5G? Siga esta ordem
+
+- Teste outro canal. Se só um falha, anote o nome e o horário.
+- Meça a velocidade no mesmo lugar, com o Wi-Fi desligado.
+- Ligue e desligue o modo avião para o celular se conectar de novo à rede.
+- Mude de cômodo ou chegue perto de uma janela.
+- Troque para um canal em qualidade menor.
+- Abra o mesmo canal no Wi-Fi. Se lá ele toca bem, a causa está na rede móvel.
+
+Se também falhar no Wi-Fi, siga o guia de [IPTV travando](/blog/iptv-travando), que separa rede, aparelho e tela extra.
+
+## Teste na rede que você vai usar
+
+O [teste grátis de 4 horas](/teste-gratis) serve para tirar essa dúvida sem pagar. Se a ideia é assistir no 4G ou no 5G, use parte do tempo com o Wi-Fi desligado e acompanhe o gasto de dados. O caminho em cada aparelho está em [instalação](/instalacao), e os períodos e valores, em [planos](/planos).
+
+O suporte atende 24 horas no WhatsApp (21) 98799-8271. Diga o modelo do celular, o aplicativo, a operadora, a velocidade medida e o canal que falhou. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
 ];
