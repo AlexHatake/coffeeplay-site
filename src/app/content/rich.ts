@@ -10,6 +10,10 @@ export type GuideLink = { href: string; label: string };
 export type GuideDoc = {
   kind: "article" | "app";
   slug: string;
+  /** Dia em que a página entrou no ar (AAAA-MM-DD, horário de Brasília). */
+  publishedAt: string;
+  /** Dia da última mudança no texto, se houve. */
+  updatedAt?: string;
   path: string;
   title: string;
   description: string;

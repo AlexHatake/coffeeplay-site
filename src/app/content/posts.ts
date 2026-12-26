@@ -18,6 +18,7 @@ export const articles: GuideDoc[] = [
   {
     kind: "article",
     slug: "iptv-travando",
+    publishedAt: "2026-10-28",
     path: "/blog/iptv-travando",
     title: "IPTV travando: como resolver | Coffee Play",
     description:
@@ -80,6 +81,7 @@ Antes de pagar um período longo só para “ver se melhora”, use o [teste gr�
   {
     kind: "article",
     slug: "internet-para-iptv-4k",
+    publishedAt: "2026-10-28",
     path: "/blog/internet-para-iptv-4k",
     title: "Qual internet preciso para IPTV 4K | Coffee Play",
     description:
@@ -138,6 +140,7 @@ Se a operadora entrega menos do que os 10 Mega no horário em que você assiste,
   {
     kind: "article",
     slug: "m3u-ou-xtream-codes",
+    publishedAt: "2026-10-28",
     path: "/blog/m3u-ou-xtream-codes",
     title: "M3U ou Xtream Codes: qual a diferença | Coffee Play",
     description:
@@ -196,6 +199,7 @@ Se um dia a lista deixar de abrir depois de uma troca de celular, o primeiro pas
   {
     kind: "article",
     slug: "como-escolher-iptv",
+    publishedAt: "2026-10-28",
     path: "/blog/como-escolher-iptv",
     title: "Como escolher um IPTV confiável | Coffee Play",
     description:
@@ -259,6 +263,7 @@ O que o anúncio não precisa prometer, e esta página também não promete, é 
   {
     kind: "article",
     slug: "iptv-e-seguro",
+    publishedAt: "2026-10-28",
     path: "/blog/iptv-e-seguro",
     title: "IPTV é seguro? Cuidados ao assinar | Coffee Play",
     description:
@@ -317,6 +322,8 @@ Se a sua dúvida é só a imagem caindo, o caminho é técnico, não de desconfi
   {
     kind: "article",
     slug: "melhor-aparelho-para-iptv",
+    publishedAt: "2026-10-28",
+    updatedAt: "2026-11-13",
     path: "/blog/melhor-aparelho-para-iptv",
     title: "Melhor aparelho para IPTV | Coffee Play",
     description:
@@ -383,6 +390,7 @@ Quem assiste em dois cômodos precisa lembrar da tela única do plano padrão an
   {
     kind: "article",
     slug: "iptv-no-chromecast",
+    publishedAt: "2026-10-30",
     path: "/blog/iptv-no-chromecast",
     title: "IPTV no Chromecast: transmitir do celular | Coffee Play",
     description:
@@ -461,6 +469,7 @@ Se algo falhar, o WhatsApp de suporte do rodapé é (21) 98799-8271 e o e-mail �
   {
     kind: "article",
     slug: "esporte-filmes-e-series",
+    publishedAt: "2026-11-05",
     path: "/blog/esporte-filmes-e-series",
     title: "Como achar esporte, filmes e séries no IPTV | Coffee Play",
     description:
@@ -534,6 +543,7 @@ Um adicional para liberar esporte ou liberar filme não está no site. Confirme 
   {
     kind: "article",
     slug: "iptv-no-fire-stick",
+    publishedAt: "2026-11-06",
     path: "/blog/iptv-no-fire-stick",
     title: "IPTV no Fire Stick e no Fire TV | Coffee Play",
     description:
@@ -621,6 +631,7 @@ Comece pela caixa que já está na HDMI, na rede que a sala tem, com uma tela po
   {
     kind: "article",
     slug: "iptv-na-smart-tv",
+    publishedAt: "2026-11-10",
     path: "/blog/iptv-na-smart-tv",
     title: "IPTV na Smart TV: Samsung, LG, Sony e Android TV | Coffee Play",
     description:
@@ -708,6 +719,7 @@ Comece pela Smart TV que já está na parede, com uma tela por vez. As quatro ho
   {
     kind: "article",
     slug: "iptv-no-computador",
+    publishedAt: "2026-11-13",
     path: "/blog/iptv-no-computador",
     title: "IPTV no computador: Windows, Mac e Linux | Coffee Play",
     description:
@@ -799,6 +811,7 @@ Comece pelo Windows, Mac ou Linux que já está em casa, com uma tela por vez, n
   {
     kind: "article",
     slug: "epg-guia-de-programacao-iptv",
+    publishedAt: "2026-11-17",
     path: "/blog/epg-guia-de-programacao-iptv",
     title: "EPG no IPTV: o guia de programação | Coffee Play",
     description:
@@ -892,6 +905,8 @@ Os períodos publicados são mensal R$ 24,90, trimestral R$ 69,90, semestral R$ 
   {
     kind: "article",
     slug: "iptv-no-celular",
+    publishedAt: "2026-11-20",
+    updatedAt: "2026-12-25",
     path: "/blog/iptv-no-celular",
     title: "IPTV no celular: Android, iPhone e iPad | Coffee Play",
     description:
@@ -977,6 +992,7 @@ Comece pelo celular que já está no seu bolso, com uma tela por vez, na rede qu
   {
     kind: "article",
     slug: "iptv-na-tv-box",
+    publishedAt: "2026-11-24",
     path: "/blog/iptv-na-tv-box",
     title: "IPTV na TV Box: MXQ, Mi Box, Android TV e Roku | Coffee Play",
     description:
@@ -1054,6 +1070,7 @@ Se precisar de ajuda, o WhatsApp do rodapé é (21) 98799-8271, com atendimento 
   {
     kind: "article",
     slug: "iptv-smarters-tivimate-ou-xciptv",
+    publishedAt: "2026-11-27",
     path: "/blog/iptv-smarters-tivimate-ou-xciptv",
     title: "IPTV Smarters, TiviMate ou XCIPTV: qual usar | Coffee Play",
     description:
@@ -1138,6 +1155,7 @@ O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Diga o modelo do aparelh
   {
     kind: "article",
     slug: "iptv-nao-abre",
+    publishedAt: "2026-12-01",
     path: "/blog/iptv-nao-abre",
     title: "IPTV não abre: lista, login e tela preta | Coffee Play",
     description:
@@ -1225,6 +1243,7 @@ O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Uma mensagem completa en
   {
     kind: "article",
     slug: "iptv-em-duas-tvs",
+    publishedAt: "2026-12-04",
     path: "/blog/iptv-em-duas-tvs",
     title: "IPTV em duas TVs: como funcionam as telas | Coffee Play",
     description:
@@ -1329,6 +1348,7 @@ Mais respostas curtas, inclusive a pergunta sobre mais de uma tela, estão nas [
   {
     kind: "article",
     slug: "iptv-atraso-no-jogo-ao-vivo",
+    publishedAt: "2026-12-08",
     path: "/blog/iptv-atraso-no-jogo-ao-vivo",
     title: "IPTV com atraso no jogo ao vivo: o que fazer | Coffee Play",
     description:
@@ -1420,6 +1440,7 @@ Fale com o suporte se a diferença for muito grande, se aparecer só em alguns c
   {
     kind: "article",
     slug: "iptv-sem-som-ou-audio-atrasado",
+    publishedAt: "2026-12-11",
     path: "/blog/iptv-sem-som-ou-audio-atrasado",
     title: "IPTV sem som ou com áudio atrasado: como resolver | Coffee Play",
     description:
@@ -1512,6 +1533,7 @@ Fale com o suporte se o som continuar ausente depois de trocar a saída, o forma
   {
     kind: "article",
     slug: "iptv-wifi-ou-cabo-de-rede",
+    publishedAt: "2026-12-15",
     path: "/blog/iptv-wifi-ou-cabo-de-rede",
     title: "IPTV no Wi-Fi ou no cabo de rede: qual escolher | Coffee Play",
     description:
@@ -1595,6 +1617,7 @@ Fale com o suporte se o problema continuar depois de testar no cabo, se aparecer
   {
     kind: "article",
     slug: "iptv-imagem-pixelada-ou-borrada",
+    publishedAt: "2026-12-18",
     path: "/blog/iptv-imagem-pixelada-ou-borrada",
     title: "IPTV com imagem pixelada ou borrada: como melhorar | Coffee Play",
     description:
@@ -1687,6 +1710,7 @@ Fale com o suporte se o defeito continuar depois de testar outros canais, outro 
   {
     kind: "article",
     slug: "o-que-testar-no-teste-gratis-de-iptv",
+    publishedAt: "2026-12-22",
     path: "/blog/o-que-testar-no-teste-gratis-de-iptv",
     title: "O que testar no teste grátis de IPTV de 4 horas | Coffee Play",
     description:
@@ -1776,6 +1800,7 @@ Para pedir o teste, use o botão da página de [teste grátis](/teste-gratis), n
   {
     kind: "article",
     slug: "iptv-funciona-no-4g-e-5g",
+    publishedAt: "2026-12-25",
     path: "/blog/iptv-funciona-no-4g-e-5g",
     title: "IPTV funciona no 4G e no 5G? O que conferir | Coffee Play",
     description:
