@@ -19,7 +19,7 @@ function abs(path: string) {
 export function buildJsonLd(
   kind: SeoKind,
   breadcrumbs: Crumb[] = [],
-  article?: { headline: string; description: string; path: string },
+  article?: { headline: string; description: string; path: string; publishedAt: string; updatedAt?: string },
 ) {
   const graph: Record<string, unknown>[] = [
     {
@@ -104,8 +104,8 @@ export function buildJsonLd(
       mainEntityOfPage: abs(article.path),
       url: abs(article.path),
       image: OG_IMAGE,
-      datePublished: "2026-10-29",
-      dateModified: "2026-10-29",
+      datePublished: article.publishedAt,
+      dateModified: article.updatedAt ?? article.publishedAt,
       author: { "@type": "Organization", name: "Coffee Play", "@id": `${SITE_URL}/#organization` },
       publisher: { "@id": `${SITE_URL}/#organization` },
     });

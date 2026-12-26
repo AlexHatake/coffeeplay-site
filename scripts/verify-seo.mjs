@@ -247,6 +247,15 @@ for (const route of manifest) {
     if (articleLd.headline !== route.h1Includes[0]) {
       fail(`${route.path} Article headline "${articleLd.headline}"`);
     }
+    const { datePublished, dateModified } = articleLd;
+    const today = new Date().toISOString().slice(0, 10);
+    for (const [name, value] of Object.entries({ datePublished, dateModified })) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value ?? "") || Number.isNaN(Date.parse(value))) {
+        fail(`${route.path} Article ${name} "${value}" (set publishedAt as YYYY-MM-DD)`);
+      }
+      if (value > today) fail(`${route.path} Article ${name} ${value} is in the future`);
+    }
+    if (dateModified < datePublished) fail(`${route.path} Article dateModified is before datePublished`);
   }
   if (route.minWords) {
     const articleHtml = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/);

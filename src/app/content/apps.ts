@@ -4,6 +4,7 @@ export const appGuides: GuideDoc[] = [
   {
     kind: "app",
     slug: "iptv-smarters-pro",
+    publishedAt: "2026-10-28",
     path: "/apps/iptv-smarters-pro",
     title: "IPTV Smarters Pro: como usar o acesso | Coffee Play",
     description:
@@ -51,6 +52,7 @@ O teste de 4 horas serve para ver se essa tela abre a grade na sua casa antes de
   {
     kind: "app",
     slug: "tivimate",
+    publishedAt: "2026-10-28",
     path: "/apps/tivimate",
     title: "TiviMate: Xtream Codes e M3U | Coffee Play",
     description:
@@ -94,6 +96,7 @@ Para ver a imagem antes de fechar o ano, use o [teste grátis](/teste-gratis). O
   {
     kind: "app",
     slug: "xciptv",
+    publishedAt: "2026-10-28",
     path: "/apps/xciptv",
     title: "XCIPTV: login e lista M3U | Coffee Play",
     description:
