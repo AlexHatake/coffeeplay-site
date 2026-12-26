@@ -48,7 +48,6 @@ for (const route of seoRoutes) {
   console.log(`prerendered ${route.path} -> ${route.file} (${page.length} bytes)`);
 }
 
-const today = new Date().toISOString().slice(0, 10);
 const urls = seoRoutes.filter((route) => !route.noindex);
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -57,7 +56,7 @@ ${urls
     const loc = route.path === "/" ? "https://coffeeplay.com.br/" : `https://coffeeplay.com.br${route.path}`;
     return `  <url>
     <loc>${loc}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${route.lastmod}</lastmod>
     <changefreq>${route.changefreq}</changefreq>
     <priority>${route.priority}</priority>
   </url>`;

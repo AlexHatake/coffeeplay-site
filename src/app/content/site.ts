@@ -231,10 +231,17 @@ export type SeoRoute = {
   kind: SeoKind;
   changefreq?: "weekly" | "monthly";
   priority?: string;
+  /** Dia da última mudança no texto da página (AAAA-MM-DD, horário de Brasília). Vai para o sitemap. */
+  lastmod?: string;
   noindex?: boolean;
   minWords?: number;
   maxWords?: number;
 };
+
+/** A página inicial e o /blog listam todos os artigos, então mudam a cada artigo novo. */
+function withNewestArticle(ownDate: string) {
+  return articles.reduce((latest, { publishedAt }) => (publishedAt > latest ? publishedAt : latest), ownDate);
+}
 
 export const seoRoutes: SeoRoute[] = [
   {
@@ -256,6 +263,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "home",
     changefreq: "weekly",
     priority: "1.0",
+    lastmod: withNewestArticle("2026-11-10"),
   },
   {
     path: "/planos",
@@ -268,6 +276,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "planos",
     changefreq: "weekly",
     priority: "0.9",
+    lastmod: "2026-12-04",
   },
   {
     path: "/faq",
@@ -280,6 +289,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "faq",
     changefreq: "monthly",
     priority: "0.7",
+    lastmod: "2026-10-28",
   },
   {
     path: "/instalacao",
@@ -292,6 +302,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "hub",
     changefreq: "monthly",
     priority: "0.8",
+    lastmod: "2026-10-28",
   },
   ...devicePages.map((device) => ({
     path: `/instalacao/${device.slug}`,
@@ -304,6 +315,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "device" as const,
     changefreq: "monthly" as const,
     priority: "0.8",
+    lastmod: "2026-10-28",
   })),
   {
     path: "/teste-gratis",
@@ -316,6 +328,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "teste",
     changefreq: "weekly",
     priority: "0.8",
+    lastmod: "2026-12-21",
   },
   {
     path: "/comprar-iptv",
@@ -328,6 +341,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "comprar",
     changefreq: "weekly",
     priority: "0.8",
+    lastmod: "2026-12-04",
   },
   {
     path: "/blog",
@@ -340,6 +354,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "blog",
     changefreq: "weekly",
     priority: "0.7",
+    lastmod: withNewestArticle("2026-11-17"),
   },
   ...articles.map((article) => ({
     path: article.path,
@@ -352,6 +367,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "article" as const,
     changefreq: "monthly" as const,
     priority: "0.6",
+    lastmod: article.updatedAt ?? article.publishedAt,
     minWords: article.minWords,
     maxWords: article.maxWords,
   })),
@@ -366,6 +382,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "apps",
     changefreq: "monthly",
     priority: "0.6",
+    lastmod: "2026-10-28",
   },
   ...appGuides.map((app) => ({
     path: app.path,
@@ -378,6 +395,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "app" as const,
     changefreq: "monthly" as const,
     priority: "0.6",
+    lastmod: app.updatedAt ?? app.publishedAt,
   })),
   {
     path: "/404",

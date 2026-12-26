@@ -277,6 +277,13 @@ if (locs.length !== indexable.length) fail(`sitemap has ${locs.length} urls, exp
 for (const route of indexable) {
   const loc = route.path === "/" ? "https://coffeeplay.com.br/" : `https://coffeeplay.com.br${route.path}`;
   if (!locs.includes(loc)) fail(`sitemap missing ${loc}`);
+  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(route.lastmod ?? "") && !Number.isNaN(Date.parse(route.lastmod));
+  if (!validDate || route.lastmod > new Date().toISOString().slice(0, 10)) {
+    fail(`${route.path} lastmod "${route.lastmod}" (set lastmod in site.ts as YYYY-MM-DD, not in the future)`);
+  }
+  if (!sitemap.includes(`<loc>${loc}</loc>\n    <lastmod>${route.lastmod}</lastmod>`)) {
+    fail(`sitemap lastmod for ${loc} is not ${route.lastmod}`);
+  }
 }
 if (sitemap.includes("/404")) fail("sitemap includes the 404 url");
 if (!fs.existsSync(path.join(dist, "og-image.png"))) fail("og-image.png was not copied to dist");
