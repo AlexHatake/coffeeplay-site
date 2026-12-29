@@ -1156,6 +1156,7 @@ O suporte atende no WhatsApp (21) 98799-8271, 24 horas. Diga o modelo do aparelh
     kind: "article",
     slug: "iptv-nao-abre",
     publishedAt: "2026-12-01",
+    updatedAt: "2026-12-29",
     path: "/blog/iptv-nao-abre",
     title: "IPTV não abre: lista, login e tela preta | Coffee Play",
     description:
@@ -1182,7 +1183,7 @@ Anote a frase exata que aparece na tela. Cada player escreve o erro de um jeito,
 
 ## O aplicativo não abre
 
-Quando o problema é antes da lista, feche o aplicativo por completo e abra de novo. Se continuar, desligue o aparelho da tomada ou reinicie o celular, espere um pouco e ligue outra vez. Veja também se há espaço livre e se a loja do próprio aparelho oferece uma atualização do aplicativo ou do sistema.
+Quando o problema é antes da lista, feche o aplicativo por completo e abra de novo. Se continuar, desligue o aparelho da tomada ou reinicie o celular, espere um pouco e ligue outra vez. Veja também se há espaço livre, [limpe o cache do aplicativo](/blog/iptv-limpar-cache-e-memoria) e confira se a loja do próprio aparelho oferece uma atualização do aplicativo ou do sistema.
 
 Se só um player falha, outro que esteja na loja do aparelho e aceite o mesmo formato serve de comparação. A página de [apps](/apps) mostra como alguns deles pedem o acesso, e o texto [Smarters, TiviMate ou XCIPTV](/blog/iptv-smarters-tivimate-ou-xciptv) ajuda a escolher. O Coffee Play não exige um aplicativo único. Antes de apagar e reinstalar, confirme que você ainda tem a mensagem com os dados, porque o player pode perder o que estava salvo.
 
@@ -1904,6 +1905,137 @@ Se também falhar no Wi-Fi, siga o guia de [IPTV travando](/blog/iptv-travando),
 O [teste grátis de 4 horas](/teste-gratis) serve para tirar essa dúvida sem pagar. Se a ideia é assistir no 4G ou no 5G, use parte do tempo com o Wi-Fi desligado e acompanhe o gasto de dados. O caminho em cada aparelho está em [instalação](/instalacao), e os períodos e valores, em [planos](/planos).
 
 O suporte atende 24 horas no WhatsApp (21) 98799-8271. Diga o modelo do celular, o aplicativo, a operadora, a velocidade medida e o canal que falhou. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
+`,
+  },
+  {
+    kind: "article",
+    slug: "iptv-limpar-cache-e-memoria",
+    publishedAt: "2026-12-29",
+    path: "/blog/iptv-limpar-cache-e-memoria",
+    title: "IPTV com memória cheia: como limpar o cache | Coffee Play",
+    description:
+      "O aplicativo de IPTV fecha sozinho ou avisa memória cheia? Veja como limpar o cache no Fire Stick, na TV e no celular sem perder o login da lista.",
+    h1: "IPTV com memória cheia: como limpar o cache do aplicativo",
+    eyebrow: "Guia",
+    intro:
+      "O aplicativo demora para abrir, fecha no meio do canal ou a TV avisa que falta memória. Antes de trocar de aparelho, vale limpar o cache e liberar espaço. O cuidado principal é não confundir “limpar cache” com “limpar dados”, porque a segunda opção costuma apagar o seu acesso.",
+    related: [
+      { href: "/blog/iptv-nao-abre", label: "IPTV não abre" },
+      { href: "/blog/iptv-no-fire-stick", label: "IPTV no Fire Stick" },
+      relatedBase.travando,
+      relatedBase.aparelho,
+    ],
+    minWords: 800,
+    maxWords: 1500,
+    body: `
+## Limpar cache ou limpar dados: a diferença
+
+Cache são arquivos temporários que o aplicativo guarda para abrir mais rápido, como logotipos de canais e capas de filmes. Dados são o que faz o aplicativo ser seu: a lista cadastrada, o login, os favoritos e os ajustes.
+
+- Limpar cache apaga só os temporários. O aplicativo baixa tudo de novo quando precisar.
+- Limpar dados deixa o aplicativo como recém-instalado. Você terá de cadastrar o acesso outra vez.
+- Desinstalar remove o aplicativo e, na maioria dos aparelhos, também os dados.
+
+Comece sempre pelo cache. Antes de passar para as outras duas opções, separe o link M3U ou o servidor, o usuário e a senha que você recebeu por WhatsApp ou e-mail. Se não lembra qual dos dois usa, veja [M3U ou Xtream Codes](/blog/m3u-ou-xtream-codes).
+
+## Memória e armazenamento não são a mesma coisa
+
+O aviso de “memória cheia” pode falar de duas coisas. O armazenamento é o espaço onde ficam os aplicativos instalados, as fotos e os arquivos. A memória RAM é o espaço de trabalho, usado pelo que está aberto naquele momento.
+
+- Falta de armazenamento: o aparelho não instala nem atualiza aplicativos, ou mostra um aviso de pouco espaço.
+- Falta de memória RAM: o aplicativo fecha sozinho, volta para a tela inicial ou engasga ao abrir uma lista grande.
+
+Limpar o cache e remover aplicativos ajuda no primeiro caso. No segundo, o que resolve é fechar o que está aberto e reiniciar o aparelho.
+
+## Sinais de que o problema está no aparelho
+
+- O menu do player demora a responder, mesmo sem nenhum canal aberto.
+- As capas e os logotipos aparecem pela metade ou não aparecem.
+- Outros aplicativos também ficaram lentos.
+- O mesmo canal, na mesma rede, roda bem em outro aparelho. Feche o primeiro antes de testar, porque os planos padrão são para 1 tela.
+
+Se o menu está rápido e só a imagem para, o cache dificilmente é o culpado. Nesse caso, siga o guia de [IPTV travando](/blog/iptv-travando), que começa pela internet.
+
+## Como limpar o cache no Fire Stick
+
+O caminho abaixo é o que a Amazon indica na ajuda do Fire TV:
+
+- Abra Configurações no menu do Fire TV.
+- Entre em Aplicativos e depois em Gerenciar aplicativos instalados.
+- Escolha o player que você usa.
+- Selecione Limpar cache. Deixe Limpar dados para o caso de o problema continuar.
+
+A mesma tela pode trazer uma opção para limpar o cache de todos os aplicativos de uma vez. O nome exato muda com o idioma e a versão do sistema. Para revisar a configuração do aparelho, veja [IPTV no Fire Stick](/blog/iptv-no-fire-stick).
+
+## Como limpar o cache na TV Samsung
+
+Segundo o suporte da Samsung, os passos podem variar conforme o modelo e a versão do sistema. Em linhas gerais:
+
+- Abra Configurações e escolha Todas as configurações.
+- Entre em Suporte e depois em Cuidados com o dispositivo.
+- Abra Gerenciar armazenamento e selecione o aplicativo.
+- Abra os detalhes do aplicativo e escolha Limpar cache.
+
+A própria Samsung avisa que limpar os dados desconecta as contas do aplicativo, e que limpar o cache não faz isso.
+
+## O que fazer na TV LG
+
+Quando aparece a mensagem de que o aplicativo vai reiniciar para usar melhor a memória, a LG orienta dois passos antes de apagar qualquer coisa:
+
+- Desligue a função Quick Start+, que fica dentro de Configurações, na parte Geral. O submenu muda conforme o ano da TV.
+- Tire a TV da tomada e ligue de novo depois de 10 minutos.
+
+Se o aviso voltar, remova aplicativos que ninguém usa e tente outra vez.
+
+## Android TV, TV Box e celular Android
+
+Em aparelhos com Android, o caminho costuma ser parecido: Configurações, Aplicativos, a lista com todos os aplicativos, o player e, por fim, Limpar cache. Em alguns celulares, a opção fica dentro de Armazenamento, na página do aplicativo. TV Box de marcas diferentes podem mudar a ordem e os nomes, então procure pela palavra “aplicativos”.
+
+Na mesma página costuma haver um botão para forçar a parada. Ele fecha o aplicativo por completo e é útil quando o player congela.
+
+## E no iPhone ou iPad
+
+O sistema da Apple não oferece um botão geral de limpar cache por aplicativo. Em Ajustes, Geral e Armazenamento, toque no nome do player para ver quanto ele ocupa. Ali existem duas opções diferentes:
+
+- Desinstalar o app libera o espaço do aplicativo e mantém os documentos e dados.
+- Apagar o app remove o aplicativo e os dados dele.
+
+Prefira a primeira. Depois, instale de novo pela App Store e confira se a lista continua cadastrada.
+
+## Como liberar mais espaço
+
+- Remova jogos e aplicativos que você não abre há meses.
+- Apague vídeos e downloads antigos do celular ou da TV Box.
+- Deixe só um player de IPTV instalado, depois de escolher o que funciona melhor para você.
+- Reinicie o aparelho depois da limpeza, para fechar o que ficou aberto.
+
+Evite instalar aplicativos que prometem “acelerar” a TV. Eles também ocupam espaço, e os menus do próprio aparelho já fazem o necessário.
+
+## A lista grande pesa no aparelho
+
+O Coffee Play tem mais de 90.000 conteúdos, entre canais, filmes e séries. Ao abrir, o player precisa organizar nomes, categorias e imagens, e um aparelho simples sente mais esse trabalho.
+
+- Espere a lista terminar de carregar antes de navegar.
+- Use os favoritos para chegar direto aos seus canais.
+- Se o player permitir, oculte categorias que você não assiste.
+- Abra um canal em HD antes de tentar um em 4K.
+
+Atualizar a lista toda vez que abre o aplicativo raramente ajuda. Faça isso quando faltar um canal ou quando o guia de programação estiver errado.
+
+## Limpou tudo e continua fechando
+
+- Procure uma atualização do player na loja do aparelho e outra do sistema.
+- Teste um segundo player da loja oficial. Se ele funcionar com o mesmo acesso, a falha está no primeiro. A página de [aplicativos](/apps) mostra exemplos.
+- Teste o acesso em outro aparelho, com o primeiro fechado.
+- Só então limpe os dados ou reinstale, com o login em mãos.
+
+Se o player abre, mas a lista não entra ou o login é recusado, o passo a passo certo é o de [IPTV não abre](/blog/iptv-nao-abre). E se o aparelho é antigo e já não recebe atualizações, compare as opções em [melhor aparelho para IPTV](/blog/melhor-aparelho-para-iptv).
+
+## Teste antes de trocar de aparelho
+
+O [teste grátis de 4 horas](/teste-gratis) ajuda a descobrir se a sua TV, o seu celular ou a sua TV Box dá conta do recado. Limpe o cache, reinicie e use parte do tempo para abrir canais, filmes e séries no mesmo aparelho do dia a dia. O caminho de cada um está em [instalação](/instalacao), e os períodos e valores, em [planos](/planos).
+
+O suporte atende 24 horas no WhatsApp (21) 98799-8271. Informe o modelo do aparelho, o nome do player e a mensagem que aparece na tela. Não publique o seu usuário e a sua senha em grupos ou comentários. Outras respostas curtas estão nas [dúvidas frequentes](/faq).
 `,
   },
 ];
