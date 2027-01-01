@@ -328,7 +328,7 @@ export const seoRoutes: SeoRoute[] = [
     kind: "teste",
     changefreq: "weekly",
     priority: "0.8",
-    lastmod: "2026-12-21",
+    lastmod: "2027-01-01",
   },
   {
     path: "/comprar-iptv",
